@@ -1,0 +1,101 @@
+{
+  "and_example": {
+    "a": "-2/7",
+    "b": "5/7",
+    "eta_out": "5/14",
+    "lambda": "2/7",
+    "rho": "4/5",
+    "walsh0": "1/2",
+    "walsh1": "1/2"
+  },
+  "conditional_mask_cells": 21504,
+  "mask_channels_checked": 10752,
+  "rows": [
+    {
+      "balanced": 70,
+      "best_correlation_histogram": {
+        "0": 2,
+        "1": 14,
+        "1/2": 56,
+        "1/3": 56,
+        "1/7": 16,
+        "3/5": 112
+      },
+      "eta": "0",
+      "informative": 254,
+      "nonconstant": 254,
+      "rho": "1"
+    },
+    {
+      "balanced": 70,
+      "best_correlation_histogram": {
+        "0": 2,
+        "1/2": 112,
+        "1/8": 16,
+        "2/5": 56,
+        "2/7": 56,
+        "4/5": 14
+      },
+      "eta": "1/10",
+      "informative": 254,
+      "nonconstant": 254,
+      "rho": "4/5"
+    },
+    {
+      "balanced": 70,
+      "best_correlation_histogram": {
+        "0": 2,
+        "3/10": 56,
+        "3/13": 56,
+        "3/29": 16,
+        "3/5": 14,
+        "9/23": 112
+      },
+      "eta": "1/5",
+      "informative": 254,
+      "nonconstant": 254,
+      "rho": "3/5"
+    },
+    {
+      "balanced": 70,
+      "best_correlation_histogram": {
+        "0": 2,
+        "1/13": 16,
+        "1/5": 56,
+        "1/6": 56,
+        "2/5": 14,
+        "3/11": 112
+      },
+      "eta": "3/10",
+      "informative": 254,
+      "nonconstant": 254,
+      "rho": "2/5"
+    },
+    {
+      "balanced": 70,
+      "best_correlation_histogram": {
+        "0": 2,
+        "1/10": 56,
+        "1/11": 56,
+        "1/23": 16,
+        "1/5": 14,
+        "1/7": 112
+      },
+      "eta": "2/5",
+      "informative": 254,
+      "nonconstant": 254,
+      "rho": "1/5"
+    },
+    {
+      "balanced": 70,
+      "best_correlation_histogram": {
+        "0": 256
+      },
+      "eta": "1/2",
+      "informative": 0,
+      "nonconstant": 254,
+      "rho": "0"
+    }
+  ],
+  "tables": 256
+}

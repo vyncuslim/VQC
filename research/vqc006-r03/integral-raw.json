@@ -1,0 +1,331 @@
+{
+  "cases": [
+    {
+      "base_hex": "98d8a41d",
+      "column": 0,
+      "complete_column": true,
+      "h": 2,
+      "positions": [
+        0,
+        1
+      ],
+      "rows": [
+        {
+          "balanced_bytes": 4,
+          "columns_full_bijection": 1,
+          "round": 1,
+          "uniform_bytes": 2,
+          "xor_hex": "00000000"
+        },
+        {
+          "balanced_bytes": 4,
+          "columns_full_bijection": 2,
+          "round": 2,
+          "uniform_bytes": 4,
+          "xor_hex": "00000000"
+        },
+        {
+          "balanced_bytes": 4,
+          "columns_full_bijection": 2,
+          "round": 3,
+          "uniform_bytes": 4,
+          "xor_hex": "00000000"
+        },
+        {
+          "balanced_bytes": 4,
+          "columns_full_bijection": 0,
+          "round": 4,
+          "uniform_bytes": 0,
+          "xor_hex": "00000000"
+        },
+        {
+          "balanced_bytes": 0,
+          "columns_full_bijection": 0,
+          "round": 5,
+          "uniform_bytes": 0,
+          "xor_hex": "4063f045"
+        },
+        {
+          "balanced_bytes": 0,
+          "columns_full_bijection": 0,
+          "round": 6,
+          "uniform_bytes": 0,
+          "xor_hex": "e881cd1b"
+        },
+        {
+          "balanced_bytes": 0,
+          "columns_full_bijection": 0,
+          "round": 7,
+          "uniform_bytes": 0,
+          "xor_hex": "3958239b"
+        },
+        {
+          "balanced_bytes": 0,
+          "columns_full_bijection": 0,
+          "round": 8,
+          "uniform_bytes": 0,
+          "xor_hex": "3e48d7a8"
+        }
+      ],
+      "samples": 65536,
+      "seed": 202612050603,
+      "w": 2
+    },
+    {
+      "base_hex": "7d9512b726cd53c9",
+      "column": 1,
+      "complete_column": true,
+      "h": 2,
+      "positions": [
+        0,
+        1
+      ],
+      "rows": [
+        {
+          "balanced_bytes": 8,
+          "columns_full_bijection": 1,
+          "round": 1,
+          "uniform_bytes": 2,
+          "xor_hex": "0000000000000000"
+        },
+        {
+          "balanced_bytes": 8,
+          "columns_full_bijection": 4,
+          "round": 2,
+          "uniform_bytes": 8,
+          "xor_hex": "0000000000000000"
+        },
+        {
+          "balanced_bytes": 8,
+          "columns_full_bijection": 4,
+          "round": 3,
+          "uniform_bytes": 8,
+          "xor_hex": "0000000000000000"
+        },
+        {
+          "balanced_bytes": 8,
+          "columns_full_bijection": 0,
+          "round": 4,
+          "uniform_bytes": 0,
+          "xor_hex": "0000000000000000"
+        },
+        {
+          "balanced_bytes": 0,
+          "columns_full_bijection": 0,
+          "round": 5,
+          "uniform_bytes": 0,
+          "xor_hex": "7a9e78f2df2283e3"
+        },
+        {
+          "balanced_bytes": 0,
+          "columns_full_bijection": 0,
+          "round": 6,
+          "uniform_bytes": 0,
+          "xor_hex": "75f8b00ef7ae8594"
+        },
+        {
+          "balanced_bytes": 0,
+          "columns_full_bijection": 0,
+          "round": 7,
+          "uniform_bytes": 0,
+          "xor_hex": "2e54c9e096bf7e37"
+        },
+        {
+          "balanced_bytes": 0,
+          "columns_full_bijection": 0,
+          "round": 8,
+          "uniform_bytes": 0,
+          "xor_hex": "3264bfc639cfbd99"
+        }
+      ],
+      "samples": 65536,
+      "seed": 202612050604,
+      "w": 4
+    },
+    {
+      "base_hex": "917bec6f76405974b6f384ddaee1924f",
+      "column": 2,
+      "complete_column": true,
+      "h": 2,
+      "positions": [
+        0,
+        1
+      ],
+      "rows": [
+        {
+          "balanced_bytes": 16,
+          "columns_full_bijection": 1,
+          "round": 1,
+          "uniform_bytes": 2,
+          "xor_hex": "00000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 16,
+          "columns_full_bijection": 8,
+          "round": 2,
+          "uniform_bytes": 16,
+          "xor_hex": "00000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 16,
+          "columns_full_bijection": 8,
+          "round": 3,
+          "uniform_bytes": 16,
+          "xor_hex": "00000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 16,
+          "columns_full_bijection": 0,
+          "round": 4,
+          "uniform_bytes": 0,
+          "xor_hex": "00000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 0,
+          "columns_full_bijection": 0,
+          "round": 5,
+          "uniform_bytes": 0,
+          "xor_hex": "1d78acf1159a55c102f6a23d421abf1f"
+        },
+        {
+          "balanced_bytes": 0,
+          "columns_full_bijection": 0,
+          "round": 6,
+          "uniform_bytes": 0,
+          "xor_hex": "0bdb6c4beee2d5ee3cbc0b8fd80a88de"
+        },
+        {
+          "balanced_bytes": 0,
+          "columns_full_bijection": 0,
+          "round": 7,
+          "uniform_bytes": 0,
+          "xor_hex": "174034939e272008c5f7d1d874093123"
+        },
+        {
+          "balanced_bytes": 0,
+          "columns_full_bijection": 0,
+          "round": 8,
+          "uniform_bytes": 0,
+          "xor_hex": "73e7f654acf224833550f0f2eccfd4ac"
+        }
+      ],
+      "samples": 65536,
+      "seed": 202612050605,
+      "w": 8
+    },
+    {
+      "base_hex": "71b57c0c9d1872f241a063b7c460e5703e374bc6d1352c180db3b7fe99b8f504",
+      "column": 3,
+      "complete_column": true,
+      "h": 2,
+      "positions": [
+        0,
+        1
+      ],
+      "rows": [
+        {
+          "balanced_bytes": 32,
+          "columns_full_bijection": 1,
+          "round": 1,
+          "uniform_bytes": 2,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 32,
+          "columns_full_bijection": 16,
+          "round": 2,
+          "uniform_bytes": 32,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 32,
+          "columns_full_bijection": 16,
+          "round": 3,
+          "uniform_bytes": 32,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 32,
+          "columns_full_bijection": 0,
+          "round": 4,
+          "uniform_bytes": 0,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 0,
+          "columns_full_bijection": 0,
+          "round": 5,
+          "uniform_bytes": 0,
+          "xor_hex": "18206ab19847fb47d17cb74411419c62c254fe47f9bf34ba2a95f3b3e2792578"
+        },
+        {
+          "balanced_bytes": 0,
+          "columns_full_bijection": 0,
+          "round": 6,
+          "uniform_bytes": 0,
+          "xor_hex": "a2784f5453e548f94140bb5a51d306b61dc2feff598c1812b3c3a5686fde3b9f"
+        },
+        {
+          "balanced_bytes": 0,
+          "columns_full_bijection": 0,
+          "round": 7,
+          "uniform_bytes": 0,
+          "xor_hex": "15017c146c18a44e9944dc83fc7ba12040a04b9f7de0f9cea3bb1309de39470c"
+        },
+        {
+          "balanced_bytes": 0,
+          "columns_full_bijection": 0,
+          "round": 8,
+          "uniform_bytes": 0,
+          "xor_hex": "bb2c3ee37745578e1b3c6b74cd6cd70eef334a4d7f5cbfcd95f6ee2c4835c476"
+        }
+      ],
+      "samples": 65536,
+      "seed": 202612050606,
+      "w": 16
+    },
+    {
+      "base_hex": "e2ddf0b99e36f790e127629215e1cc8d74c7e08eaab8c344f59588a4ee79fda248039cda2df52e9417def12e2f1a4799e53ace1645a8eac0156a3429d728b31b876cd2702f0126d08011bd8e0224a5f32c087c02ad7da0a54181675968ac2ac0a2381f3389ddf37f56ed23b393d95c68dc0181b2887180074ed959522b991b83",
+      "column": 3,
+      "complete_column": false,
+      "h": 8,
+      "positions": [
+        0,
+        5
+      ],
+      "rows": [
+        {
+          "balanced_bytes": 128,
+          "round": 1,
+          "uniform_bytes": 8,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 128,
+          "round": 2,
+          "uniform_bytes": 128,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 128,
+          "round": 3,
+          "uniform_bytes": 0,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 0,
+          "round": 4,
+          "uniform_bytes": 0,
+          "xor_hex": "fbc0e17e626f1fa97f99791e09c35b565956308535673f5247e0919a01a8f4e90548053098dd419b35921a9d090127c41577e0ab8b61503dd9111ce43de9357a24bfc4224bb2a14552f2792658365487345a77e919a7a750cf64277af47b5cb06c82ea2053b5528526999f77c4c38f0d06b451edb36a1551b634aab1e7894f87"
+        }
+      ],
+      "samples": 65536,
+      "seed": 202612050623,
+      "w": 16
+    }
+  ],
+  "input_states": 327680,
+  "round_evaluations": 2359296,
+  "scalar_crosschecks": 150,
+  "seed": 202612050603
+}
