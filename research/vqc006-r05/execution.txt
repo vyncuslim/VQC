@@ -1,0 +1,6 @@
+63 baseline manifest entries PASS
+62 baseline + 15 new unit tests PASS
+matrix_tensor.py byte-identical
+hash_screen.py byte-identical
+signature_stateless.py byte-identical
+quantum_compare.py byte-identical

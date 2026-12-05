@@ -1,0 +1,80 @@
+{
+  "rows": [
+    {
+      "T_per_iteration": 77,
+      "T_total": 231,
+      "abstract_depth": 16,
+      "basis_checks": 32,
+      "classical_elimination_row_xors": 7,
+      "d": 2,
+      "diffuser_H": 10,
+      "diffuser_counts": {
+        "CCX": 3,
+        "X": 8
+      },
+      "ideal_known_M_iterations": 3,
+      "ideal_success": 0.9613189697265625,
+      "marked": 1,
+      "nullity": 1,
+      "oracle_counts": {
+        "CCX": 8,
+        "CX": 10,
+        "X": 14
+      },
+      "qubits": 10,
+      "rank": 3,
+      "unknown_bits": 4
+    },
+    {
+      "T_per_iteration": 287,
+      "T_total": 4879,
+      "abstract_depth": 40,
+      "basis_checks": 1024,
+      "classical_elimination_row_xors": 53,
+      "d": 3,
+      "diffuser_H": 20,
+      "diffuser_counts": {
+        "CCX": 13,
+        "X": 18
+      },
+      "ideal_known_M_iterations": 17,
+      "ideal_success": 0.9994480261540108,
+      "marked": 1,
+      "nullity": 1,
+      "oracle_counts": {
+        "CCX": 28,
+        "CX": 40,
+        "X": 34
+      },
+      "qubits": 25,
+      "rank": 8,
+      "unknown_bits": 9
+    },
+    {
+      "T_per_iteration": 581,
+      "T_total": 116781,
+      "abstract_depth": 78,
+      "basis_checks": 131072,
+      "classical_elimination_row_xors": 221,
+      "d": 4,
+      "diffuser_H": 34,
+      "diffuser_counts": {
+        "CCX": 27,
+        "X": 32
+      },
+      "ideal_known_M_iterations": 201,
+      "ideal_success": 0.9999882596461666,
+      "marked": 1,
+      "nullity": 1,
+      "oracle_counts": {
+        "CCX": 56,
+        "CX": 142,
+        "X": 62
+      },
+      "qubits": 46,
+      "rank": 15,
+      "unknown_bits": 16
+    }
+  ],
+  "seed": 202612050749
+}

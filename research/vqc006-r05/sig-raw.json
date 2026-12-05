@@ -1,0 +1,1740 @@
+{
+  "ideal_occupancy": [
+    {
+      "collision_probability": 0.07278449051888172,
+      "height": 16,
+      "signatures": 100,
+      "union_bound": 0.075531005859375
+    },
+    {
+      "collision_probability": 0.9995290743136814,
+      "height": 16,
+      "signatures": 1000,
+      "union_bound": 1
+    },
+    {
+      "collision_probability": 1.0,
+      "height": 16,
+      "signatures": 10000,
+      "union_bound": 1
+    },
+    {
+      "collision_probability": 1.1525110308452508e-06,
+      "height": 32,
+      "signatures": 100,
+      "union_bound": 1.1525116860866547e-06
+    },
+    {
+      "collision_probability": 0.00011629215306986069,
+      "height": 32,
+      "signatures": 1000,
+      "union_bound": 0.00011629890650510788
+    },
+    {
+      "collision_probability": 0.011572889986216786,
+      "height": 32,
+      "signatures": 10000,
+      "union_bound": 0.011640368029475212
+    },
+    {
+      "collision_probability": 2.683400376901623e-16,
+      "height": 64,
+      "signatures": 100,
+      "union_bound": 2.6834003769016235e-16
+    },
+    {
+      "collision_probability": 2.7077949257825107e-14,
+      "height": 64,
+      "signatures": 1000,
+      "union_bound": 2.7077949257825473e-14
+    },
+    {
+      "collision_probability": 2.7102343806669675e-12,
+      "height": 64,
+      "signatures": 10000,
+      "union_bound": 2.7102343806706397e-12
+    },
+    {
+      "collision_probability": 1.4546742591425808e-35,
+      "height": 128,
+      "signatures": 100,
+      "union_bound": 1.4546742591425808e-35
+    },
+    {
+      "collision_probability": 1.4678985705893315e-33,
+      "height": 128,
+      "signatures": 1000,
+      "union_bound": 1.4678985705893315e-33
+    },
+    {
+      "collision_probability": 1.4692210017340066e-31,
+      "height": 128,
+      "signatures": 10000,
+      "union_bound": 1.4692210017340066e-31
+    }
+  ],
+  "runs": [
+    {
+      "collision_pairs": 129,
+      "distinct_leaves": 16,
+      "exposed_both_values_relative_to_first": [
+        132,
+        122,
+        127,
+        136,
+        115,
+        129,
+        136,
+        128,
+        120,
+        129,
+        131,
+        133,
+        134,
+        119,
+        128,
+        133,
+        126,
+        140,
+        136,
+        128,
+        126,
+        122,
+        140,
+        117,
+        130,
+        115,
+        128,
+        135,
+        118,
+        140,
+        127,
+        127,
+        121,
+        125,
+        121,
+        121,
+        114,
+        140,
+        120,
+        131,
+        125,
+        128,
+        119,
+        130,
+        115,
+        114,
+        134,
+        118
+      ],
+      "height": 4,
+      "ideal_collision_probability": 1.0,
+      "leaves": 16,
+      "records": [
+        {
+          "index": 7,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 13,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 4,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 2,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 5,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 10,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 2,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 10,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 12,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 11,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 1,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 9,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 7,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 6,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 9,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 8,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 11,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 11,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 10,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 7,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 0,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 9,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 2,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 8,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 7,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 4,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 10,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 9,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 9,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 7,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 6,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 6,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 8,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 9,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 12,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 4,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 5,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 3,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 11,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 8,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 8,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 14,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 0,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 8,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 3,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 5,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 5,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 11,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 8,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 6,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 15,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 10,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 15,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 8,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 8,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 6,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 2,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 14,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 11,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 3,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 4,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 1,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 15,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 7,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        }
+      ],
+      "reused_signatures": 48,
+      "signature_bytes": 16532,
+      "signatures": 64
+    },
+    {
+      "collision_pairs": 31,
+      "distinct_leaves": 42,
+      "exposed_both_values_relative_to_first": [
+        133,
+        121,
+        124,
+        118,
+        134,
+        122,
+        131,
+        132,
+        121,
+        120,
+        132,
+        130,
+        125,
+        130,
+        130,
+        111,
+        145,
+        133,
+        136,
+        138,
+        140,
+        131
+      ],
+      "height": 6,
+      "ideal_collision_probability": 1.0,
+      "leaves": 64,
+      "records": [
+        {
+          "index": 4,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 33,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 41,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 58,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 17,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 25,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 14,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 61,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 59,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 52,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 47,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 43,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 2,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 48,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 28,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 2,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 58,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 5,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 10,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 39,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 13,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 41,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 62,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 24,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 15,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 44,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 56,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 62,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 31,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 3,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 40,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 53,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 12,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 46,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 15,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 45,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 35,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 20,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 48,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 24,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 4,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 37,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 20,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 16,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 41,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 41,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 53,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 32,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 24,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 17,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 0,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 36,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 5,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 21,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 38,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 44,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 4,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 53,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 48,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 45,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 50,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 4,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 49,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 25,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        }
+      ],
+      "reused_signatures": 22,
+      "signature_bytes": 16596,
+      "signatures": 64
+    },
+    {
+      "collision_pairs": 15,
+      "distinct_leaves": 51,
+      "exposed_both_values_relative_to_first": [
+        127,
+        118,
+        129,
+        129,
+        122,
+        133,
+        125,
+        108,
+        141,
+        123,
+        138,
+        132,
+        125
+      ],
+      "height": 8,
+      "ideal_collision_probability": 0.9998197759141126,
+      "leaves": 256,
+      "records": [
+        {
+          "index": 82,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 181,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 233,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 35,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 95,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 82,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 234,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 18,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 13,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 98,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 96,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 246,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 77,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 95,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 100,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 148,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 229,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 151,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 212,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 204,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 218,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 251,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 174,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 2,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 189,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 244,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 9,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 99,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 91,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 78,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 103,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 26,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 233,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 7,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 173,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 91,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 122,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 155,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 249,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 67,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 255,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 207,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 98,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 161,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 96,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 60,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 9,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 213,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 172,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 10,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 127,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 47,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 74,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 18,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 210,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 7,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 95,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 36,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 99,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 154,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 66,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 213,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 99,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        },
+        {
+          "index": 168,
+          "tamper_rejected": true,
+          "truncated_rejected": true,
+          "valid": true,
+          "wrong_context_rejected": true,
+          "wrong_message_rejected": true
+        }
+      ],
+      "reused_signatures": 13,
+      "signature_bytes": 16660,
+      "signatures": 64
+    }
+  ],
+  "seed": 202612050652
+}

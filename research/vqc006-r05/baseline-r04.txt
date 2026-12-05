@@ -1,0 +1,19 @@
+test_fresh_roundtrips (test_r04.Code.test_fresh_roundtrips) ... ok
+test_rs_evidence (test_r04.Code.test_rs_evidence) ... ok
+test_rs_reproduction (test_r04.Code.test_rs_reproduction) ... ok
+test_schur (test_r04.Code.test_schur) ... ok
+test_anf (test_r04.Hash.test_anf) ... ok
+test_fresh_byte (test_r04.Hash.test_fresh_byte) ... ok
+test_full_width_evidence (test_r04.Hash.test_full_width_evidence) ... ok
+test_inversion (test_r04.Math.test_inversion) ... ok
+test_isotropy (test_r04.Math.test_isotropy) ... ok
+test_mq_reproduction (test_r04.Math.test_mq_reproduction) ... ok
+test_polar_invariance (test_r04.Math.test_polar_invariance) ... ok
+test_recovered_signature_evidence (test_r04.Math.test_recovered_signature_evidence) ... ok
+test_gate_counts (test_r04.Quantum.test_gate_counts) ... ok
+test_oracle (test_r04.Quantum.test_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.514s
+
+OK
