@@ -1,0 +1,164 @@
+test_01_certificate (__main__.Test.test_01_certificate) ... ok
+test_02_fork_one_restore (__main__.Test.test_02_fork_one_restore) ... ok
+test_03_two_restore_breaks (__main__.Test.test_03_two_restore_breaks) ... ok
+test_04_weak_2of3 (__main__.Test.test_04_weak_2of3) ... ok
+test_05_fresh_stale_cert (__main__.Test.test_05_fresh_stale_cert) ... ok
+test_06_challenge_replay (__main__.Test.test_06_challenge_replay) ... ok
+test_07_duplicate_identity (__main__.Test.test_07_duplicate_identity) ... ok
+test_08_mutated_proposal (__main__.Test.test_08_mutated_proposal) ... ok
+test_09_bad_parent (__main__.Test.test_09_bad_parent) ... ok
+test_10_replayed_event_new_seq (__main__.Test.test_10_replayed_event_new_seq) ... ok
+test_11_concurrent_conflict (__main__.Test.test_11_concurrent_conflict) ... /usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa8735300>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa87366b0>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa87371f0>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa87376a0>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa8737790>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa8737880>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa8737970>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa8737a60>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa8737c40>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa8737b50>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa8737e20>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6c040>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa8737d30>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa8737f10>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6c130>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6c220>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6c310>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6c400>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6c4f0>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6c5e0>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6c6d0>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6c7c0>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6c8b0>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6c9a0>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6ca90>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6cb80>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6cc70>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6cd60>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6ce50>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6cf40>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6d030>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6d120>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6d210>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6d300>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6d3f0>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6d4e0>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6d5d0>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6d6c0>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6d7b0>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6da80>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6db70>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6dc60>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6dd50>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6df30>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6e020>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6e110>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/concurrent/futures/thread.py:48: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f4fa7a6e200>
+  def __init__(self, future, fn, args, kwargs):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_12_reopen_lock (__main__.Test.test_12_reopen_lock) ... ok
+test_13_fail_closed_partition (__main__.Test.test_13_fail_closed_partition) ... ok
+test_14_fresh_one_restore (__main__.Test.test_14_fresh_one_restore) ... ok
+test_15_model (__main__.Test.test_15_model) ... ok
+test_16_unknown_signer (__main__.Test.test_16_unknown_signer) ... ok
+test_17_gap (__main__.Test.test_17_gap) ... ok
+test_18_partial_quorum_rollback (__main__.Test.test_18_partial_quorum_rollback) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.528s
+
+OK

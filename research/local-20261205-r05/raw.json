@@ -1,0 +1,1199 @@
+[
+  {
+    "grover_iterations": 2,
+    "m": 4,
+    "n": 4,
+    "norm": 1.0,
+    "planted": 10,
+    "probability": 0.9453125,
+    "seed": 120505,
+    "solutions": 2,
+    "terms": 12,
+    "theory": 0.9453124999999999,
+    "variants": {
+      "direct": {
+        "basis_checks": 32,
+        "iteration": {
+          "CCX": 34,
+          "CX": 20,
+          "H": 8,
+          "T_count_7T": 238,
+          "X": 12,
+          "abstract_gate_depth": 55,
+          "serial_15gate_upper_bound": 550
+        },
+        "oracle": {
+          "CCX": 29,
+          "CX": 20,
+          "H": 0,
+          "T_count_7T": 203,
+          "X": 4,
+          "abstract_gate_depth": 47,
+          "serial_15gate_upper_bound": 459
+        },
+        "qubits": 11,
+        "total_T": 476
+      },
+      "shared": {
+        "basis_checks": 32,
+        "iteration": {
+          "CCX": 22,
+          "CX": 44,
+          "H": 8,
+          "T_count_7T": 154,
+          "X": 12,
+          "abstract_gate_depth": 36,
+          "serial_15gate_upper_bound": 394
+        },
+        "oracle": {
+          "CCX": 17,
+          "CX": 44,
+          "H": 0,
+          "T_count_7T": 119,
+          "X": 4,
+          "abstract_gate_depth": 27,
+          "serial_15gate_upper_bound": 303
+        },
+        "qubits": 17,
+        "total_T": 308
+      }
+    }
+  },
+  {
+    "grover_iterations": 3,
+    "m": 4,
+    "n": 4,
+    "norm": 1.0,
+    "planted": 8,
+    "probability": 0.9613189697265625,
+    "seed": 120506,
+    "solutions": 1,
+    "terms": 13,
+    "theory": 0.9613189697265625,
+    "variants": {
+      "direct": {
+        "basis_checks": 32,
+        "iteration": {
+          "CCX": 36,
+          "CX": 14,
+          "H": 8,
+          "T_count_7T": 252,
+          "X": 12,
+          "abstract_gate_depth": 43,
+          "serial_15gate_upper_bound": 574
+        },
+        "oracle": {
+          "CCX": 31,
+          "CX": 14,
+          "H": 0,
+          "T_count_7T": 217,
+          "X": 4,
+          "abstract_gate_depth": 35,
+          "serial_15gate_upper_bound": 483
+        },
+        "qubits": 11,
+        "total_T": 756
+      },
+      "shared": {
+        "basis_checks": 32,
+        "iteration": {
+          "CCX": 22,
+          "CX": 40,
+          "H": 8,
+          "T_count_7T": 154,
+          "X": 12,
+          "abstract_gate_depth": 32,
+          "serial_15gate_upper_bound": 390
+        },
+        "oracle": {
+          "CCX": 17,
+          "CX": 40,
+          "H": 0,
+          "T_count_7T": 119,
+          "X": 4,
+          "abstract_gate_depth": 23,
+          "serial_15gate_upper_bound": 299
+        },
+        "qubits": 17,
+        "total_T": 462
+      }
+    }
+  },
+  {
+    "grover_iterations": 1,
+    "m": 4,
+    "n": 4,
+    "norm": 1.0,
+    "planted": 10,
+    "probability": 0.94921875,
+    "seed": 120507,
+    "solutions": 3,
+    "terms": 11,
+    "theory": 0.94921875,
+    "variants": {
+      "direct": {
+        "basis_checks": 32,
+        "iteration": {
+          "CCX": 32,
+          "CX": 18,
+          "H": 8,
+          "T_count_7T": 224,
+          "X": 12,
+          "abstract_gate_depth": 42,
+          "serial_15gate_upper_bound": 518
+        },
+        "oracle": {
+          "CCX": 27,
+          "CX": 18,
+          "H": 0,
+          "T_count_7T": 189,
+          "X": 4,
+          "abstract_gate_depth": 35,
+          "serial_15gate_upper_bound": 427
+        },
+        "qubits": 11,
+        "total_T": 224
+      },
+      "shared": {
+        "basis_checks": 32,
+        "iteration": {
+          "CCX": 20,
+          "CX": 40,
+          "H": 8,
+          "T_count_7T": 140,
+          "X": 12,
+          "abstract_gate_depth": 36,
+          "serial_15gate_upper_bound": 360
+        },
+        "oracle": {
+          "CCX": 15,
+          "CX": 40,
+          "H": 0,
+          "T_count_7T": 105,
+          "X": 4,
+          "abstract_gate_depth": 27,
+          "serial_15gate_upper_bound": 269
+        },
+        "qubits": 16,
+        "total_T": 140
+      }
+    }
+  },
+  {
+    "grover_iterations": 3,
+    "m": 6,
+    "n": 6,
+    "norm": 1.0,
+    "planted": 41,
+    "probability": 0.9981388254091144,
+    "seed": 120505,
+    "solutions": 3,
+    "terms": 45,
+    "theory": 0.9981388254091145,
+    "variants": {
+      "direct": {
+        "basis_checks": 128,
+        "iteration": {
+          "CCX": 108,
+          "CX": 38,
+          "H": 12,
+          "T_count_7T": 756,
+          "X": 20,
+          "abstract_gate_depth": 129,
+          "serial_15gate_upper_bound": 1690
+        },
+        "oracle": {
+          "CCX": 99,
+          "CX": 38,
+          "H": 0,
+          "T_count_7T": 693,
+          "X": 8,
+          "abstract_gate_depth": 117,
+          "serial_15gate_upper_bound": 1531
+        },
+        "qubits": 17,
+        "total_T": 2268
+      },
+      "shared": {
+        "basis_checks": 128,
+        "iteration": {
+          "CCX": 48,
+          "CX": 128,
+          "H": 12,
+          "T_count_7T": 336,
+          "X": 20,
+          "abstract_gate_depth": 64,
+          "serial_15gate_upper_bound": 880
+        },
+        "oracle": {
+          "CCX": 39,
+          "CX": 128,
+          "H": 0,
+          "T_count_7T": 273,
+          "X": 8,
+          "abstract_gate_depth": 51,
+          "serial_15gate_upper_bound": 721
+        },
+        "qubits": 32,
+        "total_T": 1008
+      }
+    }
+  },
+  {
+    "grover_iterations": 6,
+    "m": 6,
+    "n": 6,
+    "norm": 0.9999999999999998,
+    "planted": 33,
+    "probability": 0.996585680786799,
+    "seed": 120506,
+    "solutions": 1,
+    "terms": 42,
+    "theory": 0.9965856807867991,
+    "variants": {
+      "direct": {
+        "basis_checks": 128,
+        "iteration": {
+          "CCX": 102,
+          "CX": 38,
+          "H": 12,
+          "T_count_7T": 714,
+          "X": 14,
+          "abstract_gate_depth": 117,
+          "serial_15gate_upper_bound": 1594
+        },
+        "oracle": {
+          "CCX": 93,
+          "CX": 38,
+          "H": 0,
+          "T_count_7T": 651,
+          "X": 2,
+          "abstract_gate_depth": 105,
+          "serial_15gate_upper_bound": 1435
+        },
+        "qubits": 17,
+        "total_T": 4284
+      },
+      "shared": {
+        "basis_checks": 128,
+        "iteration": {
+          "CCX": 46,
+          "CX": 122,
+          "H": 12,
+          "T_count_7T": 322,
+          "X": 14,
+          "abstract_gate_depth": 64,
+          "serial_15gate_upper_bound": 838
+        },
+        "oracle": {
+          "CCX": 37,
+          "CX": 122,
+          "H": 0,
+          "T_count_7T": 259,
+          "X": 2,
+          "abstract_gate_depth": 51,
+          "serial_15gate_upper_bound": 679
+        },
+        "qubits": 31,
+        "total_T": 1932
+      }
+    }
+  },
+  {
+    "grover_iterations": 4,
+    "m": 6,
+    "n": 6,
+    "norm": 1.0,
+    "planted": 43,
+    "probability": 0.999182315543294,
+    "seed": 120507,
+    "solutions": 2,
+    "terms": 47,
+    "theory": 0.9991823155432941,
+    "variants": {
+      "direct": {
+        "basis_checks": 128,
+        "iteration": {
+          "CCX": 112,
+          "CX": 40,
+          "H": 12,
+          "T_count_7T": 784,
+          "X": 16,
+          "abstract_gate_depth": 128,
+          "serial_15gate_upper_bound": 1748
+        },
+        "oracle": {
+          "CCX": 103,
+          "CX": 40,
+          "H": 0,
+          "T_count_7T": 721,
+          "X": 4,
+          "abstract_gate_depth": 117,
+          "serial_15gate_upper_bound": 1589
+        },
+        "qubits": 17,
+        "total_T": 3136
+      },
+      "shared": {
+        "basis_checks": 128,
+        "iteration": {
+          "CCX": 48,
+          "CX": 134,
+          "H": 12,
+          "T_count_7T": 336,
+          "X": 16,
+          "abstract_gate_depth": 66,
+          "serial_15gate_upper_bound": 882
+        },
+        "oracle": {
+          "CCX": 39,
+          "CX": 134,
+          "H": 0,
+          "T_count_7T": 273,
+          "X": 4,
+          "abstract_gate_depth": 53,
+          "serial_15gate_upper_bound": 723
+        },
+        "qubits": 32,
+        "total_T": 1344
+      }
+    }
+  },
+  {
+    "grover_iterations": 8,
+    "m": 8,
+    "n": 8,
+    "norm": 1.0000000000000002,
+    "planted": 167,
+    "probability": 0.9956198656943223,
+    "seed": 120505,
+    "solutions": 2,
+    "terms": 119,
+    "theory": 0.9956198656943223,
+    "variants": {
+      "direct": {
+        "basis_checks": 512,
+        "iteration": {
+          "CCX": 264,
+          "CX": 54,
+          "H": 16,
+          "T_count_7T": 1848,
+          "X": 24,
+          "abstract_gate_depth": 280,
+          "serial_15gate_upper_bound": 4054
+        },
+        "oracle": {
+          "CCX": 251,
+          "CX": 54,
+          "H": 0,
+          "T_count_7T": 1757,
+          "X": 8,
+          "abstract_gate_depth": 263,
+          "serial_15gate_upper_bound": 3827
+        },
+        "qubits": 23,
+        "total_T": 14784
+      },
+      "shared": {
+        "basis_checks": 512,
+        "iteration": {
+          "CCX": 82,
+          "CX": 292,
+          "H": 16,
+          "T_count_7T": 574,
+          "X": 24,
+          "abstract_gate_depth": 102,
+          "serial_15gate_upper_bound": 1562
+        },
+        "oracle": {
+          "CCX": 69,
+          "CX": 292,
+          "H": 0,
+          "T_count_7T": 483,
+          "X": 8,
+          "abstract_gate_depth": 85,
+          "serial_15gate_upper_bound": 1335
+        },
+        "qubits": 51,
+        "total_T": 4592
+      }
+    }
+  },
+  {
+    "grover_iterations": 12,
+    "m": 8,
+    "n": 8,
+    "norm": 0.9999999999999994,
+    "planted": 133,
+    "probability": 0.9999470421032738,
+    "seed": 120506,
+    "solutions": 1,
+    "terms": 110,
+    "theory": 0.9999470421032736,
+    "variants": {
+      "direct": {
+        "basis_checks": 512,
+        "iteration": {
+          "CCX": 246,
+          "CX": 64,
+          "H": 16,
+          "T_count_7T": 1722,
+          "X": 20,
+          "abstract_gate_depth": 264,
+          "serial_15gate_upper_bound": 3790
+        },
+        "oracle": {
+          "CCX": 233,
+          "CX": 64,
+          "H": 0,
+          "T_count_7T": 1631,
+          "X": 4,
+          "abstract_gate_depth": 249,
+          "serial_15gate_upper_bound": 3563
+        },
+        "qubits": 23,
+        "total_T": 20664
+      },
+      "shared": {
+        "basis_checks": 512,
+        "iteration": {
+          "CCX": 82,
+          "CX": 284,
+          "H": 16,
+          "T_count_7T": 574,
+          "X": 20,
+          "abstract_gate_depth": 108,
+          "serial_15gate_upper_bound": 1550
+        },
+        "oracle": {
+          "CCX": 69,
+          "CX": 284,
+          "H": 0,
+          "T_count_7T": 483,
+          "X": 4,
+          "abstract_gate_depth": 91,
+          "serial_15gate_upper_bound": 1323
+        },
+        "qubits": 51,
+        "total_T": 6888
+      }
+    }
+  },
+  {
+    "grover_iterations": 7,
+    "m": 8,
+    "n": 8,
+    "norm": 1.0000000000000002,
+    "planted": 173,
+    "probability": 0.9968460471843463,
+    "seed": 120507,
+    "solutions": 3,
+    "terms": 106,
+    "theory": 0.9968460471843464,
+    "variants": {
+      "direct": {
+        "basis_checks": 512,
+        "iteration": {
+          "CCX": 238,
+          "CX": 58,
+          "H": 16,
+          "T_count_7T": 1666,
+          "X": 26,
+          "abstract_gate_depth": 257,
+          "serial_15gate_upper_bound": 3670
+        },
+        "oracle": {
+          "CCX": 225,
+          "CX": 58,
+          "H": 0,
+          "T_count_7T": 1575,
+          "X": 10,
+          "abstract_gate_depth": 241,
+          "serial_15gate_upper_bound": 3443
+        },
+        "qubits": 23,
+        "total_T": 11662
+      },
+      "shared": {
+        "basis_checks": 512,
+        "iteration": {
+          "CCX": 82,
+          "CX": 270,
+          "H": 16,
+          "T_count_7T": 574,
+          "X": 26,
+          "abstract_gate_depth": 102,
+          "serial_15gate_upper_bound": 1542
+        },
+        "oracle": {
+          "CCX": 69,
+          "CX": 270,
+          "H": 0,
+          "T_count_7T": 483,
+          "X": 10,
+          "abstract_gate_depth": 85,
+          "serial_15gate_upper_bound": 1315
+        },
+        "qubits": 51,
+        "total_T": 4018
+      }
+    }
+  },
+  {
+    "grover_iterations": 12,
+    "m": 10,
+    "n": 10,
+    "norm": 0.9999999999999998,
+    "planted": 671,
+    "probability": 0.9999470421032738,
+    "seed": 120505,
+    "solutions": 4,
+    "terms": 230,
+    "theory": 0.9999470421032736,
+    "variants": {
+      "direct": {
+        "basis_checks": 2048,
+        "iteration": {
+          "CCX": 494,
+          "CX": 94,
+          "H": 20,
+          "T_count_7T": 3458,
+          "X": 28,
+          "abstract_gate_depth": 505,
+          "serial_15gate_upper_bound": 7552
+        },
+        "oracle": {
+          "CCX": 477,
+          "CX": 94,
+          "H": 0,
+          "T_count_7T": 3339,
+          "X": 8,
+          "abstract_gate_depth": 485,
+          "serial_15gate_upper_bound": 7257
+        },
+        "qubits": 29,
+        "total_T": 41496
+      },
+      "shared": {
+        "basis_checks": 2048,
+        "iteration": {
+          "CCX": 124,
+          "CX": 554,
+          "H": 20,
+          "T_count_7T": 868,
+          "X": 28,
+          "abstract_gate_depth": 142,
+          "serial_15gate_upper_bound": 2462
+        },
+        "oracle": {
+          "CCX": 107,
+          "CX": 554,
+          "H": 0,
+          "T_count_7T": 749,
+          "X": 8,
+          "abstract_gate_depth": 121,
+          "serial_15gate_upper_bound": 2167
+        },
+        "qubits": 74,
+        "total_T": 10416
+      }
+    }
+  },
+  {
+    "grover_iterations": 25,
+    "m": 10,
+    "n": 10,
+    "norm": 1.0000000000000002,
+    "planted": 534,
+    "probability": 0.9994612447444077,
+    "seed": 120506,
+    "solutions": 1,
+    "terms": 229,
+    "theory": 0.9994612447444079,
+    "variants": {
+      "direct": {
+        "basis_checks": 2048,
+        "iteration": {
+          "CCX": 492,
+          "CX": 90,
+          "H": 20,
+          "T_count_7T": 3444,
+          "X": 28,
+          "abstract_gate_depth": 515,
+          "serial_15gate_upper_bound": 7518
+        },
+        "oracle": {
+          "CCX": 475,
+          "CX": 90,
+          "H": 0,
+          "T_count_7T": 3325,
+          "X": 8,
+          "abstract_gate_depth": 499,
+          "serial_15gate_upper_bound": 7223
+        },
+        "qubits": 29,
+        "total_T": 86100
+      },
+      "shared": {
+        "basis_checks": 2048,
+        "iteration": {
+          "CCX": 124,
+          "CX": 548,
+          "H": 20,
+          "T_count_7T": 868,
+          "X": 28,
+          "abstract_gate_depth": 144,
+          "serial_15gate_upper_bound": 2456
+        },
+        "oracle": {
+          "CCX": 107,
+          "CX": 548,
+          "H": 0,
+          "T_count_7T": 749,
+          "X": 8,
+          "abstract_gate_depth": 123,
+          "serial_15gate_upper_bound": 2161
+        },
+        "qubits": 74,
+        "total_T": 21700
+      }
+    }
+  },
+  {
+    "grover_iterations": 14,
+    "m": 10,
+    "n": 10,
+    "norm": 1.0,
+    "planted": 694,
+    "probability": 0.9999998719582075,
+    "seed": 120507,
+    "solutions": 3,
+    "terms": 216,
+    "theory": 0.9999998719582076,
+    "variants": {
+      "direct": {
+        "basis_checks": 2048,
+        "iteration": {
+          "CCX": 466,
+          "CX": 90,
+          "H": 20,
+          "T_count_7T": 3262,
+          "X": 28,
+          "abstract_gate_depth": 483,
+          "serial_15gate_upper_bound": 7128
+        },
+        "oracle": {
+          "CCX": 449,
+          "CX": 90,
+          "H": 0,
+          "T_count_7T": 3143,
+          "X": 8,
+          "abstract_gate_depth": 463,
+          "serial_15gate_upper_bound": 6833
+        },
+        "qubits": 29,
+        "total_T": 45668
+      },
+      "shared": {
+        "basis_checks": 2048,
+        "iteration": {
+          "CCX": 124,
+          "CX": 522,
+          "H": 20,
+          "T_count_7T": 868,
+          "X": 28,
+          "abstract_gate_depth": 138,
+          "serial_15gate_upper_bound": 2430
+        },
+        "oracle": {
+          "CCX": 107,
+          "CX": 522,
+          "H": 0,
+          "T_count_7T": 749,
+          "X": 8,
+          "abstract_gate_depth": 117,
+          "serial_15gate_upper_bound": 2135
+        },
+        "qubits": 74,
+        "total_T": 12152
+      }
+    }
+  },
+  {
+    "m": 16,
+    "n": 16,
+    "planted": 42971,
+    "seed": 120505,
+    "terms": 948,
+    "variants": {
+      "direct": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 1954,
+          "CX": 260,
+          "H": 32,
+          "T_count_7T": 13678,
+          "X": 46,
+          "abstract_gate_depth": 1969,
+          "serial_15gate_upper_bound": 29648
+        },
+        "oracle": {
+          "CCX": 1925,
+          "CX": 260,
+          "H": 0,
+          "T_count_7T": 13475,
+          "X": 14,
+          "abstract_gate_depth": 1937,
+          "serial_15gate_upper_bound": 29149
+        },
+        "qubits": 47
+      },
+      "shared": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 298,
+          "CX": 2156,
+          "H": 32,
+          "T_count_7T": 2086,
+          "X": 46,
+          "abstract_gate_depth": 284,
+          "serial_15gate_upper_bound": 6704
+        },
+        "oracle": {
+          "CCX": 269,
+          "CX": 2156,
+          "H": 0,
+          "T_count_7T": 1883,
+          "X": 14,
+          "abstract_gate_depth": 251,
+          "serial_15gate_upper_bound": 6205
+        },
+        "qubits": 167
+      }
+    }
+  },
+  {
+    "m": 16,
+    "n": 16,
+    "planted": 34176,
+    "seed": 120506,
+    "terms": 969,
+    "variants": {
+      "direct": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 1996,
+          "CX": 254,
+          "H": 32,
+          "T_count_7T": 13972,
+          "X": 44,
+          "abstract_gate_depth": 2000,
+          "serial_15gate_upper_bound": 30270
+        },
+        "oracle": {
+          "CCX": 1967,
+          "CX": 254,
+          "H": 0,
+          "T_count_7T": 13769,
+          "X": 12,
+          "abstract_gate_depth": 1971,
+          "serial_15gate_upper_bound": 29771
+        },
+        "qubits": 47
+      },
+      "shared": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 298,
+          "CX": 2192,
+          "H": 32,
+          "T_count_7T": 2086,
+          "X": 44,
+          "abstract_gate_depth": 296,
+          "serial_15gate_upper_bound": 6738
+        },
+        "oracle": {
+          "CCX": 269,
+          "CX": 2192,
+          "H": 0,
+          "T_count_7T": 1883,
+          "X": 12,
+          "abstract_gate_depth": 263,
+          "serial_15gate_upper_bound": 6239
+        },
+        "qubits": 167
+      }
+    }
+  },
+  {
+    "m": 16,
+    "n": 16,
+    "planted": 44462,
+    "seed": 120507,
+    "terms": 950,
+    "variants": {
+      "direct": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 1958,
+          "CX": 234,
+          "H": 32,
+          "T_count_7T": 13706,
+          "X": 48,
+          "abstract_gate_depth": 1982,
+          "serial_15gate_upper_bound": 29684
+        },
+        "oracle": {
+          "CCX": 1929,
+          "CX": 234,
+          "H": 0,
+          "T_count_7T": 13503,
+          "X": 16,
+          "abstract_gate_depth": 1951,
+          "serial_15gate_upper_bound": 29185
+        },
+        "qubits": 47
+      },
+      "shared": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 298,
+          "CX": 2134,
+          "H": 32,
+          "T_count_7T": 2086,
+          "X": 48,
+          "abstract_gate_depth": 304,
+          "serial_15gate_upper_bound": 6684
+        },
+        "oracle": {
+          "CCX": 269,
+          "CX": 2134,
+          "H": 0,
+          "T_count_7T": 1883,
+          "X": 16,
+          "abstract_gate_depth": 271,
+          "serial_15gate_upper_bound": 6185
+        },
+        "qubits": 167
+      }
+    }
+  },
+  {
+    "m": 32,
+    "n": 32,
+    "planted": 3100432446,
+    "seed": 120505,
+    "terms": 7869,
+    "variants": {
+      "direct": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 15860,
+          "CX": 1034,
+          "H": 64,
+          "T_count_7T": 111020,
+          "X": 92,
+          "abstract_gate_depth": 15890,
+          "serial_15gate_upper_bound": 239090
+        },
+        "oracle": {
+          "CCX": 15799,
+          "CX": 1034,
+          "H": 0,
+          "T_count_7T": 110593,
+          "X": 28,
+          "abstract_gate_depth": 15825,
+          "serial_15gate_upper_bound": 238047
+        },
+        "qubits": 95
+      },
+      "shared": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 1114,
+          "CX": 16772,
+          "H": 64,
+          "T_count_7T": 7798,
+          "X": 92,
+          "abstract_gate_depth": 916,
+          "serial_15gate_upper_bound": 33638
+        },
+        "oracle": {
+          "CCX": 1053,
+          "CX": 16772,
+          "H": 0,
+          "T_count_7T": 7371,
+          "X": 28,
+          "abstract_gate_depth": 851,
+          "serial_15gate_upper_bound": 32595
+        },
+        "qubits": 591
+      }
+    }
+  },
+  {
+    "m": 32,
+    "n": 32,
+    "planted": 3771414499,
+    "seed": 120506,
+    "terms": 7891,
+    "variants": {
+      "direct": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 15904,
+          "CX": 1098,
+          "H": 64,
+          "T_count_7T": 111328,
+          "X": 96,
+          "abstract_gate_depth": 15925,
+          "serial_15gate_upper_bound": 239818
+        },
+        "oracle": {
+          "CCX": 15843,
+          "CX": 1098,
+          "H": 0,
+          "T_count_7T": 110901,
+          "X": 32,
+          "abstract_gate_depth": 15865,
+          "serial_15gate_upper_bound": 238775
+        },
+        "qubits": 95
+      },
+      "shared": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 1114,
+          "CX": 16880,
+          "H": 64,
+          "T_count_7T": 7798,
+          "X": 96,
+          "abstract_gate_depth": 908,
+          "serial_15gate_upper_bound": 33750
+        },
+        "oracle": {
+          "CCX": 1053,
+          "CX": 16880,
+          "H": 0,
+          "T_count_7T": 7371,
+          "X": 32,
+          "abstract_gate_depth": 843,
+          "serial_15gate_upper_bound": 32707
+        },
+        "qubits": 591
+      }
+    }
+  },
+  {
+    "m": 32,
+    "n": 32,
+    "planted": 2445724447,
+    "seed": 120507,
+    "terms": 7999,
+    "variants": {
+      "direct": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 16120,
+          "CX": 1014,
+          "H": 64,
+          "T_count_7T": 112840,
+          "X": 98,
+          "abstract_gate_depth": 16150,
+          "serial_15gate_upper_bound": 242976
+        },
+        "oracle": {
+          "CCX": 16059,
+          "CX": 1014,
+          "H": 0,
+          "T_count_7T": 112413,
+          "X": 34,
+          "abstract_gate_depth": 16087,
+          "serial_15gate_upper_bound": 241933
+        },
+        "qubits": 95
+      },
+      "shared": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 1114,
+          "CX": 17012,
+          "H": 64,
+          "T_count_7T": 7798,
+          "X": 98,
+          "abstract_gate_depth": 912,
+          "serial_15gate_upper_bound": 33884
+        },
+        "oracle": {
+          "CCX": 1053,
+          "CX": 17012,
+          "H": 0,
+          "T_count_7T": 7371,
+          "X": 34,
+          "abstract_gate_depth": 847,
+          "serial_15gate_upper_bound": 32841
+        },
+        "qubits": 591
+      }
+    }
+  },
+  {
+    "m": 64,
+    "n": 64,
+    "planted": 11813277632985419275,
+    "seed": 120505,
+    "terms": 64000,
+    "variants": {
+      "direct": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 128250,
+          "CX": 4110,
+          "H": 128,
+          "T_count_7T": 897750,
+          "X": 180,
+          "abstract_gate_depth": 128284,
+          "serial_15gate_upper_bound": 1928168
+        },
+        "oracle": {
+          "CCX": 128125,
+          "CX": 4110,
+          "H": 0,
+          "T_count_7T": 896875,
+          "X": 52,
+          "abstract_gate_depth": 128155,
+          "serial_15gate_upper_bound": 1926037
+        },
+        "qubits": 191
+      },
+      "shared": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 4282,
+          "CX": 132110,
+          "H": 128,
+          "T_count_7T": 29974,
+          "X": 180,
+          "abstract_gate_depth": 3058,
+          "serial_15gate_upper_bound": 196648
+        },
+        "oracle": {
+          "CCX": 4157,
+          "CX": 132110,
+          "H": 0,
+          "T_count_7T": 29099,
+          "X": 52,
+          "abstract_gate_depth": 2929,
+          "serial_15gate_upper_bound": 194517
+        },
+        "qubits": 2207
+      }
+    }
+  },
+  {
+    "m": 64,
+    "n": 64,
+    "planted": 4809978314293458915,
+    "seed": 120506,
+    "terms": 64399,
+    "variants": {
+      "direct": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 129048,
+          "CX": 4138,
+          "H": 128,
+          "T_count_7T": 903336,
+          "X": 202,
+          "abstract_gate_depth": 129141,
+          "serial_15gate_upper_bound": 1940188
+        },
+        "oracle": {
+          "CCX": 128923,
+          "CX": 4138,
+          "H": 0,
+          "T_count_7T": 902461,
+          "X": 74,
+          "abstract_gate_depth": 129015,
+          "serial_15gate_upper_bound": 1938057
+        },
+        "qubits": 191
+      },
+      "shared": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 4282,
+          "CX": 132936,
+          "H": 128,
+          "T_count_7T": 29974,
+          "X": 202,
+          "abstract_gate_depth": 3066,
+          "serial_15gate_upper_bound": 197496
+        },
+        "oracle": {
+          "CCX": 4157,
+          "CX": 132936,
+          "H": 0,
+          "T_count_7T": 29099,
+          "X": 74,
+          "abstract_gate_depth": 2937,
+          "serial_15gate_upper_bound": 195365
+        },
+        "qubits": 2207
+      }
+    }
+  },
+  {
+    "m": 64,
+    "n": 64,
+    "planted": 6257553738224290591,
+    "seed": 120507,
+    "terms": 64813,
+    "variants": {
+      "direct": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 129876,
+          "CX": 3978,
+          "H": 128,
+          "T_count_7T": 909132,
+          "X": 196,
+          "abstract_gate_depth": 129889,
+          "serial_15gate_upper_bound": 1952442
+        },
+        "oracle": {
+          "CCX": 129751,
+          "CX": 3978,
+          "H": 0,
+          "T_count_7T": 908257,
+          "X": 68,
+          "abstract_gate_depth": 129761,
+          "serial_15gate_upper_bound": 1950311
+        },
+        "qubits": 191
+      },
+      "shared": {
+        "basis_checks": 34,
+        "iteration": {
+          "CCX": 4282,
+          "CX": 133604,
+          "H": 128,
+          "T_count_7T": 29974,
+          "X": 196,
+          "abstract_gate_depth": 3088,
+          "serial_15gate_upper_bound": 198158
+        },
+        "oracle": {
+          "CCX": 4157,
+          "CX": 133604,
+          "H": 0,
+          "T_count_7T": 29099,
+          "X": 68,
+          "abstract_gate_depth": 2959,
+          "serial_15gate_upper_bound": 196027
+        },
+        "qubits": 2207
+      }
+    }
+  }
+]

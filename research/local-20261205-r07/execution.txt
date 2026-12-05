@@ -1,0 +1,19 @@
+Python 3.13.5
+NumPy 2.3.5
+test_box_selection (test_tensor_spn.Screening.test_box_selection) ... ok
+test_collision_counts (test_tensor_spn.Screening.test_collision_counts) ... ok
+test_exact_path_probability (test_tensor_spn.Screening.test_exact_path_probability) ... ok
+test_exact_table (test_tensor_spn.Screening.test_exact_table) ... ok
+test_groups_partition (test_tensor_spn.Screening.test_groups_partition) ... ok
+test_inverse (test_tensor_spn.Screening.test_inverse) ... ok
+test_path_records (test_tensor_spn.Screening.test_path_records) ... ok
+test_single_transition (test_tensor_spn.Screening.test_single_transition) ... ok
+test_support (test_tensor_spn.Screening.test_support) ... ok
+test_walsh (test_tensor_spn.Screening.test_walsh) ... ok
+test_wide_records (test_tensor_spn.Screening.test_wide_records) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.094s
+
+OK
+Independent second seeded execution: byte-identical JSON

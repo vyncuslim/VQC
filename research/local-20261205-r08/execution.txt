@@ -1,0 +1,19 @@
+test_basis (test_block_decode.TestBlockDecode.test_basis) ... ok
+test_exact_exhaustive (test_block_decode.TestBlockDecode.test_exact_exhaustive) ... ok
+test_loops_and_coloops (test_block_decode.TestBlockDecode.test_loops_and_coloops) ... ok
+test_minimum_counts (test_block_decode.TestBlockDecode.test_minimum_counts) ... ok
+test_outside_span (test_block_decode.TestBlockDecode.test_outside_span) ... ok
+test_permutation_and_row_mix (test_block_decode.TestBlockDecode.test_permutation_and_row_mix) ... ok
+test_rank_cap (test_block_decode.TestBlockDecode.test_rank_cap) ... ok
+test_recorded_results (test_block_decode.TestBlockDecode.test_recorded_results) ... ok
+test_scrambled_partition (test_block_decode.TestBlockDecode.test_scrambled_partition) ... ok
+test_zero_syndrome (test_block_decode.TestBlockDecode.test_zero_syndrome) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.013s
+
+OK
+
+Two deterministic experiment runs: cmp PASS
+Prior R01-R07 manifests: all verified
+Python 3.13.5

@@ -1,0 +1,55 @@
+Python 3.13.5
+git version 2.47.3
+Prior archives: manifest verification (R01-R05)
+/tmp/vqc06-prior/research/local-20261205-r05/SHA256SUMS
+README.md: OK
+mq_oracle.py: OK
+test_mq_oracle.py: OK
+raw.json: OK
+execution.txt: OK
+/tmp/vqc06-prior/research/local-20261205-r04/SHA256SUMS
+README.md: OK
+quorum.py: OK
+test_quorum.py: OK
+experiment.py: OK
+execution.txt: OK
+raw.json: OK
+initial-resource-warning.txt: OK
+/tmp/vqc06-prior/research/local-20261205-r02/SHA256SUMS
+README.md: OK
+ring_shear.py: OK
+test_ring_shear.py: OK
+raw.json: OK
+execution.txt: OK
+/tmp/vqc06-prior/research/local-20261205-r03/SHA256SUMS
+README.md: OK
+combiner.py: OK
+test_combiner.py: OK
+raw.json: OK
+execution.txt: OK
+/tmp/vqc06-prior/vqc005-local-r01/research/local-20261205-r01/SHA256SUMS
+README.md: OK
+dense_fourier.py: OK
+test_dense_fourier.py: OK
+raw.json: OK
+execution.txt: OK
+R06 unit tests
+test_alt_rank_even (test_bent_lift.TestBentLift.test_alt_rank_even) ... ok
+test_basis_correctness (test_bent_lift.TestBentLift.test_basis_correctness) ... ok
+test_basis_error_equivalence (test_bent_lift.TestBentLift.test_basis_error_equivalence) ... ok
+test_dual_expectation_exhaustive (test_bent_lift.TestBentLift.test_dual_expectation_exhaustive) ... ok
+test_exact_tv_against_enum (test_bent_lift.TestBentLift.test_exact_tv_against_enum) ... ok
+test_noisy_basis_rejects_inconsistent_rows (test_bent_lift.TestBentLift.test_noisy_basis_rejects_inconsistent_rows) ... ok
+test_pair_lift_exhaustive (test_bent_lift.TestBentLift.test_pair_lift_exhaustive) ... ok
+test_rank_support (test_bent_lift.TestBentLift.test_rank_support) ... ok
+test_uniform_diagonal_exact (test_bent_lift.TestBentLift.test_uniform_diagonal_exact) ... ok
+test_walsh_bent (test_bent_lift.TestBentLift.test_walsh_bent) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.060s
+
+OK
+R06 deterministic full experiment reproduction
+fd2cf3ea5c6a321b5d08bf04f229c03c330d2d217f7f454bd49f3a7bac5447ca  raw.json
+fd2cf3ea5c6a321b5d08bf04f229c03c330d2d217f7f454bd49f3a7bac5447ca  /tmp/vqc06-rerun.json
+BYTE_IDENTICAL

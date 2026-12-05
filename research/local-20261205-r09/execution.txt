@@ -1,0 +1,21 @@
+test_affine_quotient_exhaustive (test_nonlinear_fiber.Tests.test_affine_quotient_exhaustive) ... ok
+test_all_preimages (test_nonlinear_fiber.Tests.test_all_preimages) ... ok
+test_bad_target (test_nonlinear_fiber.Tests.test_bad_target) ... ok
+test_basis (test_nonlinear_fiber.Tests.test_basis) ... ok
+test_exact_span_and_degree (test_nonlinear_fiber.Tests.test_exact_span_and_degree) ... ok
+test_full_rank_control (test_nonlinear_fiber.Tests.test_full_rank_control) ... ok
+test_gray (test_nonlinear_fiber.Tests.test_gray) ... ok
+test_invertible (test_nonlinear_fiber.Tests.test_invertible) ... ok
+test_kernel (test_nonlinear_fiber.Tests.test_kernel) ... ok
+test_permutation (test_nonlinear_fiber.Tests.test_permutation) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.013s
+
+OK
+
+Reproduction: second deterministic run byte-identical
+3c8f10ea81b580ac3e4b366475d541efe828767e4ca619764159ab364328c32b  raw.json
+3c8f10ea81b580ac3e4b366475d541efe828767e4ca619764159ab364328c32b  /tmp/vqc-r09-repeat.json
+Python 3.13.5
+Sat Dec  5 00:58:57 UTC 2026

@@ -1,0 +1,18 @@
+test_disjoint_parallel (test_fault_cost.Tests.test_disjoint_parallel) ... ok
+test_distance_minimal (test_fault_cost.Tests.test_distance_minimal) ... ok
+test_grover (test_fault_cost.Tests.test_grover) ... ok
+test_invalid (test_fault_cost.Tests.test_invalid) ... ok
+test_magic_budget (test_fault_cost.Tests.test_magic_budget) ... ok
+test_monotonic_error (test_fault_cost.Tests.test_monotonic_error) ... ok
+test_prior_counts_and_all_models (test_fault_cost.Tests.test_prior_counts_and_all_models) ... ok
+test_slots (test_fault_cost.Tests.test_slots) ... ok
+test_toffoli (test_fault_cost.Tests.test_toffoli) ... ok
+test_wire_dependencies (test_fault_cost.Tests.test_wire_dependencies) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.006s
+
+OK
+Reconstructed 42 circuits from 21 archived R05 systems; q/T/elementary count assertions all passed.
+Generated 1404 scenario records; second full execution byte-identical (cmp exit 0).
+Python 3.13.5; git 2.47.3. No network or hardware used by experiment.

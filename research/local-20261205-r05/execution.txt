@@ -1,0 +1,19 @@
+test_clean_both_targets (__main__.TestOracle.test_clean_both_targets) ... ok
+test_cost_formula (__main__.TestOracle.test_cost_formula) ... ok
+test_empty_quadratic (__main__.TestOracle.test_empty_quadratic) ... ok
+test_grover (__main__.TestOracle.test_grover) ... ok
+test_inverse (__main__.TestOracle.test_inverse) ... ok
+test_mcx (__main__.TestOracle.test_mcx) ... ok
+test_planted (__main__.TestOracle.test_planted) ... ok
+test_toffoli_decomp (__main__.TestOracle.test_toffoli_decomp) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.244s
+
+OK
+3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+NumPy 2.3.5
+Second execution: raw JSON byte-identical
+systems: 21
+basis checks: 16932
+max probability error: 2.220446049250313e-16
