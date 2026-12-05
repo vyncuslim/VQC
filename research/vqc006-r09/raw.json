@@ -1,0 +1,1111 @@
+{
+  "summary": {
+    "instances": 12,
+    "rank_evaluations": 25126,
+    "minor_checks": 5696,
+    "xl_unique": 4,
+    "xl_contradictions": 4,
+    "xl_unresolved": 4,
+    "toy_hulls": 4,
+    "signature_exact_assignments": 54225
+  },
+  "math": [
+    {
+      "n": 4,
+      "r": 1,
+      "m": 10,
+      "seed": 1778974976,
+      "planted": false,
+      "witness": null,
+      "A": [
+        [
+          42644,
+          5147,
+          48386,
+          15354,
+          33287,
+          64879,
+          48087,
+          3411,
+          16244,
+          15428
+        ],
+        [
+          54650,
+          43738,
+          49486,
+          65523,
+          6613,
+          62001,
+          21865,
+          14874,
+          13529,
+          10355
+        ]
+      ],
+      "B": [
+        53880,
+        44867
+      ],
+      "rank_evaluations": 1025,
+      "minor_checks": 216,
+      "minor_count": 72,
+      "candidates": [],
+      "linearizations": [
+        {
+          "degree": 2,
+          "monomials": 56,
+          "rows": 72,
+          "rank": 56,
+          "row_xors": 1116,
+          "inconsistent": true,
+          "forced_bits": 0,
+          "recovered": null
+        },
+        {
+          "degree": 3,
+          "monomials": 176,
+          "rows": 792,
+          "rank": 176,
+          "row_xors": 43514,
+          "inconsistent": true,
+          "forced_bits": 0,
+          "recovered": null
+        }
+      ],
+      "ideal_known_M_grover": null
+    },
+    {
+      "n": 4,
+      "r": 1,
+      "m": 10,
+      "seed": 1778974977,
+      "planted": true,
+      "witness": 75,
+      "A": [
+        [
+          34485,
+          4634,
+          5575,
+          41653,
+          38358,
+          42687,
+          35021,
+          4577,
+          20049,
+          7984
+        ],
+        [
+          55217,
+          15853,
+          35524,
+          1885,
+          46624,
+          26496,
+          52321,
+          57618,
+          1864,
+          13930
+        ]
+      ],
+      "B": [
+        11847,
+        43496
+      ],
+      "rank_evaluations": 1029,
+      "minor_checks": 288,
+      "minor_count": 72,
+      "candidates": [
+        75
+      ],
+      "linearizations": [
+        {
+          "degree": 2,
+          "monomials": 56,
+          "rows": 72,
+          "rank": 55,
+          "row_xors": 1067,
+          "inconsistent": false,
+          "forced_bits": 10,
+          "recovered": 75
+        },
+        {
+          "degree": 3,
+          "monomials": 176,
+          "rows": 792,
+          "rank": 175,
+          "row_xors": 42368,
+          "inconsistent": false,
+          "forced_bits": 10,
+          "recovered": 75
+        }
+      ],
+      "ideal_known_M_grover": 25
+    },
+    {
+      "n": 4,
+      "r": 1,
+      "m": 10,
+      "seed": 1778974978,
+      "planted": false,
+      "witness": null,
+      "A": [
+        [
+          59094,
+          38937,
+          25984,
+          33532,
+          43549,
+          36428,
+          14478,
+          27877,
+          3166,
+          33663
+        ],
+        [
+          51632,
+          37095,
+          37447,
+          46039,
+          20715,
+          39375,
+          63190,
+          42981,
+          64492,
+          47592
+        ]
+      ],
+      "B": [
+        29680,
+        31403
+      ],
+      "rank_evaluations": 1028,
+      "minor_checks": 216,
+      "minor_count": 72,
+      "candidates": [],
+      "linearizations": [
+        {
+          "degree": 2,
+          "monomials": 56,
+          "rows": 72,
+          "rank": 56,
+          "row_xors": 1160,
+          "inconsistent": true,
+          "forced_bits": 0,
+          "recovered": null
+        },
+        {
+          "degree": 3,
+          "monomials": 176,
+          "rows": 792,
+          "rank": 176,
+          "row_xors": 43071,
+          "inconsistent": true,
+          "forced_bits": 0,
+          "recovered": null
+        }
+      ],
+      "ideal_known_M_grover": null
+    },
+    {
+      "n": 4,
+      "r": 1,
+      "m": 10,
+      "seed": 1778974979,
+      "planted": true,
+      "witness": 451,
+      "A": [
+        [
+          50935,
+          40472,
+          52549,
+          7091,
+          48588,
+          54684,
+          2964,
+          28759,
+          32123,
+          40971
+        ],
+        [
+          52091,
+          2000,
+          55757,
+          19321,
+          65310,
+          3198,
+          28638,
+          31981,
+          51325,
+          42993
+        ]
+      ],
+      "B": [
+        23127,
+        6888
+      ],
+      "rank_evaluations": 1026,
+      "minor_checks": 288,
+      "minor_count": 72,
+      "candidates": [
+        451
+      ],
+      "linearizations": [
+        {
+          "degree": 2,
+          "monomials": 56,
+          "rows": 72,
+          "rank": 55,
+          "row_xors": 1093,
+          "inconsistent": false,
+          "forced_bits": 10,
+          "recovered": 451
+        },
+        {
+          "degree": 3,
+          "monomials": 176,
+          "rows": 792,
+          "rank": 175,
+          "row_xors": 42090,
+          "inconsistent": false,
+          "forced_bits": 10,
+          "recovered": 451
+        }
+      ],
+      "ideal_known_M_grover": 25
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "m": 10,
+      "seed": 1778975076,
+      "planted": false,
+      "witness": null,
+      "A": [
+        [
+          10934,
+          5621,
+          15350,
+          33923,
+          16775,
+          56917,
+          65374,
+          14806,
+          21974,
+          11840
+        ],
+        [
+          37500,
+          54213,
+          14499,
+          26461,
+          40577,
+          9257,
+          53643,
+          11429,
+          58715,
+          15642
+        ]
+      ],
+      "B": [
+        33621,
+        44012
+      ],
+      "rank_evaluations": 1148,
+      "minor_checks": 544,
+      "minor_count": 32,
+      "candidates": [
+        167,
+        409,
+        511,
+        533,
+        549,
+        648,
+        673,
+        688,
+        755,
+        816,
+        827,
+        925,
+        953,
+        992
+      ],
+      "linearizations": [
+        {
+          "degree": 3,
+          "monomials": 176,
+          "rows": 32,
+          "rank": 32,
+          "row_xors": 201,
+          "inconsistent": false,
+          "forced_bits": 0,
+          "recovered": null
+        },
+        {
+          "degree": 4,
+          "monomials": 386,
+          "rows": 352,
+          "rank": 292,
+          "row_xors": 19672,
+          "inconsistent": false,
+          "forced_bits": 0,
+          "recovered": null
+        }
+      ],
+      "ideal_known_M_grover": 6
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "m": 10,
+      "seed": 1778975077,
+      "planted": true,
+      "witness": 358,
+      "A": [
+        [
+          2711,
+          5108,
+          37683,
+          7628,
+          22102,
+          34181,
+          52292,
+          9572,
+          9459,
+          3380
+        ],
+        [
+          37047,
+          17650,
+          29481,
+          40947,
+          12660,
+          45464,
+          18563,
+          63405,
+          54986,
+          8963
+        ]
+      ],
+      "B": [
+        13093,
+        14549
+      ],
+      "rank_evaluations": 1142,
+      "minor_checks": 480,
+      "minor_count": 32,
+      "candidates": [
+        122,
+        137,
+        178,
+        246,
+        342,
+        358,
+        374,
+        549,
+        596,
+        754,
+        854,
+        876
+      ],
+      "linearizations": [
+        {
+          "degree": 3,
+          "monomials": 176,
+          "rows": 32,
+          "rank": 32,
+          "row_xors": 192,
+          "inconsistent": false,
+          "forced_bits": 0,
+          "recovered": null
+        },
+        {
+          "degree": 4,
+          "monomials": 386,
+          "rows": 352,
+          "rank": 292,
+          "row_xors": 21720,
+          "inconsistent": false,
+          "forced_bits": 0,
+          "recovered": null
+        }
+      ],
+      "ideal_known_M_grover": 7
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "m": 10,
+      "seed": 1778975078,
+      "planted": false,
+      "witness": null,
+      "A": [
+        [
+          27380,
+          39415,
+          58228,
+          15749,
+          27037,
+          44406,
+          31751,
+          22624,
+          26364,
+          37243
+        ],
+        [
+          36534,
+          59896,
+          27562,
+          11129,
+          55231,
+          20439,
+          29236,
+          45402,
+          10862,
+          44161
+        ]
+      ],
+      "B": [
+        8925,
+        32260
+      ],
+      "rank_evaluations": 1126,
+      "minor_checks": 480,
+      "minor_count": 32,
+      "candidates": [
+        15,
+        75,
+        149,
+        187,
+        338,
+        406,
+        426,
+        578,
+        780,
+        838,
+        903,
+        935
+      ],
+      "linearizations": [
+        {
+          "degree": 3,
+          "monomials": 176,
+          "rows": 32,
+          "rank": 32,
+          "row_xors": 234,
+          "inconsistent": false,
+          "forced_bits": 0,
+          "recovered": null
+        },
+        {
+          "degree": 4,
+          "monomials": 386,
+          "rows": 352,
+          "rank": 292,
+          "row_xors": 21429,
+          "inconsistent": false,
+          "forced_bits": 0,
+          "recovered": null
+        }
+      ],
+      "ideal_known_M_grover": 7
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "m": 10,
+      "seed": 1778975079,
+      "planted": true,
+      "witness": 238,
+      "A": [
+        [
+          19157,
+          40950,
+          19377,
+          42186,
+          32332,
+          63142,
+          20253,
+          17618,
+          6105,
+          45583
+        ],
+        [
+          35965,
+          32463,
+          8224,
+          54231,
+          30794,
+          55910,
+          60220,
+          27218,
+          6655,
+          45720
+        ]
+      ],
+      "B": [
+        34388,
+        560
+      ],
+      "rank_evaluations": 1142,
+      "minor_checks": 384,
+      "minor_count": 32,
+      "candidates": [
+        95,
+        152,
+        191,
+        238,
+        664,
+        719,
+        839,
+        841,
+        888
+      ],
+      "linearizations": [
+        {
+          "degree": 3,
+          "monomials": 176,
+          "rows": 32,
+          "rank": 32,
+          "row_xors": 243,
+          "inconsistent": false,
+          "forced_bits": 0,
+          "recovered": null
+        },
+        {
+          "degree": 4,
+          "monomials": 386,
+          "rows": 352,
+          "rank": 292,
+          "row_xors": 21657,
+          "inconsistent": false,
+          "forced_bits": 0,
+          "recovered": null
+        }
+      ],
+      "ideal_known_M_grover": 8
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "m": 12,
+      "seed": 1778975176,
+      "planted": false,
+      "witness": null,
+      "A": [
+        [
+          3456720,
+          3184583,
+          29997507,
+          13591515,
+          3835809,
+          17885190,
+          1293518,
+          12595819,
+          19776397,
+          13633347,
+          20330943,
+          3152735
+        ],
+        [
+          2781618,
+          26378300,
+          19976502,
+          31399197,
+          31466051,
+          11005559,
+          4951203,
+          2920908,
+          11733254,
+          32031023,
+          7191785,
+          32447793
+        ]
+      ],
+      "B": [
+        23286453,
+        25447375
+      ],
+      "rank_evaluations": 4108,
+      "minor_checks": 600,
+      "minor_count": 200,
+      "candidates": [],
+      "linearizations": [
+        {
+          "degree": 3,
+          "monomials": 299,
+          "rows": 200,
+          "rank": 200,
+          "row_xors": 9771,
+          "inconsistent": false,
+          "forced_bits": 0,
+          "recovered": null
+        },
+        {
+          "degree": 4,
+          "monomials": 794,
+          "rows": 2600,
+          "rank": 794,
+          "row_xors": 750488,
+          "inconsistent": true,
+          "forced_bits": 0,
+          "recovered": null
+        }
+      ],
+      "ideal_known_M_grover": null
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "m": 12,
+      "seed": 1778975177,
+      "planted": true,
+      "witness": 2119,
+      "A": [
+        [
+          3186417,
+          3707334,
+          332038,
+          10156692,
+          12816496,
+          25146326,
+          27365332,
+          20524761,
+          11186856,
+          16786487,
+          22428532,
+          19696744
+        ],
+        [
+          9583160,
+          24213650,
+          425667,
+          1804460,
+          12696395,
+          11810175,
+          23707442,
+          24874965,
+          10564405,
+          3878038,
+          10055426,
+          6045566
+        ]
+      ],
+      "B": [
+        22046814,
+        17055621
+      ],
+      "rank_evaluations": 4115,
+      "minor_checks": 800,
+      "minor_count": 200,
+      "candidates": [
+        2119
+      ],
+      "linearizations": [
+        {
+          "degree": 3,
+          "monomials": 299,
+          "rows": 200,
+          "rank": 200,
+          "row_xors": 9664,
+          "inconsistent": false,
+          "forced_bits": 0,
+          "recovered": null
+        },
+        {
+          "degree": 4,
+          "monomials": 794,
+          "rows": 2600,
+          "rank": 793,
+          "row_xors": 755969,
+          "inconsistent": false,
+          "forced_bits": 12,
+          "recovered": 2119
+        }
+      ],
+      "ideal_known_M_grover": 50
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "m": 12,
+      "seed": 1778975178,
+      "planted": false,
+      "witness": null,
+      "A": [
+        [
+          3997330,
+          3152837,
+          5333313,
+          22534877,
+          25866171,
+          29399845,
+          2506647,
+          21976029,
+          28045479,
+          5617784,
+          75125,
+          23011682
+        ],
+        [
+          17834683,
+          27446296,
+          1480712,
+          31684323,
+          14057980,
+          30241672,
+          3228566,
+          3735639,
+          4434062,
+          17831111,
+          10197091,
+          23134376
+        ]
+      ],
+      "B": [
+        33089106,
+        23700139
+      ],
+      "rank_evaluations": 4115,
+      "minor_checks": 600,
+      "minor_count": 200,
+      "candidates": [],
+      "linearizations": [
+        {
+          "degree": 3,
+          "monomials": 299,
+          "rows": 200,
+          "rank": 200,
+          "row_xors": 9608,
+          "inconsistent": false,
+          "forced_bits": 0,
+          "recovered": null
+        },
+        {
+          "degree": 4,
+          "monomials": 794,
+          "rows": 2600,
+          "rank": 794,
+          "row_xors": 752305,
+          "inconsistent": true,
+          "forced_bits": 0,
+          "recovered": null
+        }
+      ],
+      "ideal_known_M_grover": null
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "m": 12,
+      "seed": 1778975179,
+      "planted": true,
+      "witness": 3232,
+      "A": [
+        [
+          3727027,
+          3677636,
+          27117956,
+          16925586,
+          24361066,
+          28295413,
+          26479757,
+          11947887,
+          2916738,
+          25533196,
+          6367166,
+          4437589
+        ],
+        [
+          27814193,
+          21050550,
+          18888701,
+          2614098,
+          32970996,
+          31369344,
+          18051079,
+          23993934,
+          5345981,
+          12843390,
+          7293832,
+          13771495
+        ]
+      ],
+      "B": [
+        20625944,
+        6685078
+      ],
+      "rank_evaluations": 4122,
+      "minor_checks": 800,
+      "minor_count": 200,
+      "candidates": [
+        3232
+      ],
+      "linearizations": [
+        {
+          "degree": 3,
+          "monomials": 299,
+          "rows": 200,
+          "rank": 200,
+          "row_xors": 9921,
+          "inconsistent": false,
+          "forced_bits": 0,
+          "recovered": null
+        },
+        {
+          "degree": 4,
+          "monomials": 794,
+          "rows": 2600,
+          "rank": 793,
+          "row_xors": 749566,
+          "inconsistent": false,
+          "forced_bits": 12,
+          "recovered": 3232
+        }
+      ],
+      "ideal_known_M_grover": 50
+    }
+  ],
+  "toy_hash": {
+    "state_bits": 16,
+    "field": "GF(16), x^4+x+1",
+    "ddt_max": 4,
+    "walsh_abs_max": 8,
+    "branch": [
+      {
+        "layer": 0,
+        "difference": 3,
+        "mask": 3
+      },
+      {
+        "layer": 1,
+        "difference": 3,
+        "mask": 3
+      }
+    ],
+    "hull": [
+      {
+        "kind": "differential_exact_integer",
+        "input": 1,
+        "stages": [
+          {
+            "round": 1,
+            "nonzero_bins": 7,
+            "total_weight": 4096,
+            "denominator": 4096,
+            "max_weight": 1024,
+            "max_probability": 0.25,
+            "argmax": 3593
+          },
+          {
+            "round": 2,
+            "nonzero_bins": 225,
+            "total_weight": 16777216,
+            "denominator": 16777216,
+            "max_weight": 458752,
+            "max_probability": 0.02734375,
+            "argmax": 6385
+          },
+          {
+            "round": 3,
+            "nonzero_bins": 50625,
+            "total_weight": 68719476736,
+            "denominator": 68719476736,
+            "max_weight": 20774912,
+            "max_probability": 0.00030231475830078125,
+            "argmax": 172
+          },
+          {
+            "round": 4,
+            "nonzero_bins": 65025,
+            "total_weight": 281474976710656,
+            "denominator": 281474976710656,
+            "max_weight": 21722300416,
+            "max_probability": 0.00007717311382293701,
+            "argmax": 1
+          }
+        ]
+      },
+      {
+        "kind": "differential_exact_integer",
+        "input": 4660,
+        "stages": [
+          {
+            "round": 1,
+            "nonzero_bins": 2401,
+            "total_weight": 4096,
+            "denominator": 4096,
+            "max_weight": 16,
+            "max_probability": 0.00390625,
+            "argmax": 10136
+          },
+          {
+            "round": 2,
+            "nonzero_bins": 65025,
+            "total_weight": 16777216,
+            "denominator": 16777216,
+            "max_weight": 2304,
+            "max_probability": 0.0001373291015625,
+            "argmax": 211
+          },
+          {
+            "round": 3,
+            "nonzero_bins": 65535,
+            "total_weight": 68719476736,
+            "denominator": 68719476736,
+            "max_weight": 2228224,
+            "max_probability": 0.0000324249267578125,
+            "argmax": 2575
+          },
+          {
+            "round": 4,
+            "nonzero_bins": 65535,
+            "total_weight": 281474976710656,
+            "denominator": 281474976710656,
+            "max_weight": 4854755328,
+            "max_probability": 0.000017247555661015213,
+            "argmax": 6203
+          }
+        ]
+      },
+      {
+        "kind": "linear_squared_numerical",
+        "input": 1,
+        "stages": [
+          {
+            "round": 1,
+            "nonzero_bins": 10,
+            "total_weight": 1,
+            "denominator": 1,
+            "max_weight": 0.25,
+            "max_probability": 0.25,
+            "argmax": 518
+          },
+          {
+            "round": 2,
+            "nonzero_bins": 223,
+            "total_weight": 1,
+            "denominator": 1,
+            "max_weight": 0.033203125,
+            "max_probability": 0.033203125,
+            "argmax": 4849
+          },
+          {
+            "round": 3,
+            "nonzero_bins": 50625,
+            "total_weight": 1,
+            "denominator": 1,
+            "max_weight": 0.00037848949432373047,
+            "max_probability": 0.00037848949432373047,
+            "argmax": 135
+          },
+          {
+            "round": 4,
+            "nonzero_bins": 65025,
+            "total_weight": 1,
+            "denominator": 1,
+            "max_weight": 0.00009081047028303146,
+            "max_probability": 0.00009081047028303146,
+            "argmax": 1
+          }
+        ]
+      },
+      {
+        "kind": "linear_squared_numerical",
+        "input": 4660,
+        "stages": [
+          {
+            "round": 1,
+            "nonzero_bins": 10000,
+            "total_weight": 1,
+            "denominator": 1,
+            "max_weight": 0.00390625,
+            "max_probability": 0.00390625,
+            "argmax": 6606
+          },
+          {
+            "round": 2,
+            "nonzero_bins": 65025,
+            "total_weight": 1,
+            "denominator": 1,
+            "max_weight": 0.000095367431640625,
+            "max_probability": 0.000095367431640625,
+            "argmax": 1
+          },
+          {
+            "round": 3,
+            "nonzero_bins": 65535,
+            "total_weight": 1,
+            "denominator": 1,
+            "max_weight": 0.00003835558891296387,
+            "max_probability": 0.00003835558891296387,
+            "argmax": 518
+          },
+          {
+            "round": 4,
+            "nonzero_bins": 65535,
+            "total_weight": 1,
+            "denominator": 1,
+            "max_weight": 0.00002095839590765536,
+            "max_probability": 0.00002095839590765536,
+            "argmax": 4660
+          }
+        ]
+      }
+    ]
+  },
+  "sig": {
+    "tiny": [
+      {
+        "q": 1,
+        "hits": 15,
+        "all": 225,
+        "p": 0.06666666666666667
+      },
+      {
+        "q": 2,
+        "hits": 915,
+        "all": 3375,
+        "p": 0.27111111111111114
+      },
+      {
+        "q": 3,
+        "hits": 23865,
+        "all": 50625,
+        "p": 0.47140740740740744
+      }
+    ],
+    "model_t256_k16": [
+      {
+        "q": 1,
+        "p": 9.921863733593241e-26,
+        "negative_log2": 83.05951932361016
+      },
+      {
+        "q": 2,
+        "p": 3.5475161233110835e-17,
+        "negative_log2": 54.64596837179635
+      },
+      {
+        "q": 4,
+        "p": 1.0359829112020434e-11,
+        "negative_log2": 36.49020883815679
+      },
+      {
+        "q": 8,
+        "p": 2.7388872282932376e-7,
+        "negative_log2": 21.799906798873423
+      },
+      {
+        "q": 16,
+        "p": 0.0007460651318082029,
+        "negative_log2": 10.38841079567085
+      },
+      {
+        "q": 32,
+        "p": 0.11184677850553919,
+        "negative_log2": 3.1604043914721323
+      }
+    ]
+  }
+}
