@@ -1,0 +1,18 @@
+test_exact_full_width_certificate (test_ring_shear.TestSieve.test_exact_full_width_certificate) ... ok
+test_exhaustive_inverse (test_ring_shear.TestSieve.test_exhaustive_inverse) ... ok
+test_explicit_affine_invariants (test_ring_shear.TestSieve.test_explicit_affine_invariants) ... ok
+test_full_width_inverse (test_ring_shear.TestSieve.test_full_width_inverse) ... ok
+test_locality (test_ring_shear.TestSieve.test_locality) ... ok
+test_pack (test_ring_shear.TestSieve.test_pack) ... ok
+test_paired_each_shear (test_ring_shear.TestSieve.test_paired_each_shear) ... ok
+test_rank_primitive (test_ring_shear.TestSieve.test_rank_primitive) ... ok
+test_raw_certificates (test_ring_shear.TestSieve.test_raw_certificates) ... ok
+test_rotated_each_shear (test_ring_shear.TestSieve.test_rotated_each_shear) ... ok
+test_small_exhaustive_rank (test_ring_shear.TestSieve.test_small_exhaustive_rank) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.779s
+
+OK
+
+Byte-identical independent seeded rerun: PASS

@@ -1,0 +1,774 @@
+{
+  "seed": 2026120503,
+  "provider": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)",
+  "kem": [
+    {
+      "trial": 0,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 1,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 2,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 3,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 4,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 5,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 6,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 7,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 8,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 9,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 10,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 11,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 12,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 13,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 14,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 15,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 16,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 17,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 18,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 19,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 20,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 21,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 22,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    },
+    {
+      "trial": 23,
+      "ciphertext_bytes": 1088,
+      "roundtrip": true,
+      "distinct_tuple": true,
+      "weak_secret_unchanged": true,
+      "modes": {
+        "xor": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "hash_keys": {
+          "real_key_equal": true,
+          "random_control_equal": false
+        },
+        "bound": {
+          "real_key_equal": false,
+          "random_control_equal": false
+        }
+      }
+    }
+  ],
+  "signature": [
+    {
+      "algorithm": "ML-DSA-65",
+      "trial": 0,
+      "mode": "concat",
+      "original_accept": true,
+      "alternate_accept": true,
+      "same_bytes": true
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "trial": 0,
+      "mode": "framed",
+      "original_accept": true,
+      "alternate_accept": false,
+      "same_bytes": false
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "trial": 1,
+      "mode": "concat",
+      "original_accept": true,
+      "alternate_accept": true,
+      "same_bytes": true
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "trial": 1,
+      "mode": "framed",
+      "original_accept": true,
+      "alternate_accept": false,
+      "same_bytes": false
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "trial": 2,
+      "mode": "concat",
+      "original_accept": true,
+      "alternate_accept": true,
+      "same_bytes": true
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "trial": 2,
+      "mode": "framed",
+      "original_accept": true,
+      "alternate_accept": false,
+      "same_bytes": false
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "trial": 3,
+      "mode": "concat",
+      "original_accept": true,
+      "alternate_accept": true,
+      "same_bytes": true
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "trial": 3,
+      "mode": "framed",
+      "original_accept": true,
+      "alternate_accept": false,
+      "same_bytes": false
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "trial": 4,
+      "mode": "concat",
+      "original_accept": true,
+      "alternate_accept": true,
+      "same_bytes": true
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "trial": 4,
+      "mode": "framed",
+      "original_accept": true,
+      "alternate_accept": false,
+      "same_bytes": false
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "trial": 5,
+      "mode": "concat",
+      "original_accept": true,
+      "alternate_accept": true,
+      "same_bytes": true
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "trial": 5,
+      "mode": "framed",
+      "original_accept": true,
+      "alternate_accept": false,
+      "same_bytes": false
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "trial": 6,
+      "mode": "concat",
+      "original_accept": true,
+      "alternate_accept": true,
+      "same_bytes": true
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "trial": 6,
+      "mode": "framed",
+      "original_accept": true,
+      "alternate_accept": false,
+      "same_bytes": false
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "trial": 7,
+      "mode": "concat",
+      "original_accept": true,
+      "alternate_accept": true,
+      "same_bytes": true
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "trial": 7,
+      "mode": "framed",
+      "original_accept": true,
+      "alternate_accept": false,
+      "same_bytes": false
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "trial": 0,
+      "mode": "concat",
+      "original_accept": true,
+      "alternate_accept": true,
+      "same_bytes": true
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "trial": 0,
+      "mode": "framed",
+      "original_accept": true,
+      "alternate_accept": false,
+      "same_bytes": false
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "trial": 1,
+      "mode": "concat",
+      "original_accept": true,
+      "alternate_accept": true,
+      "same_bytes": true
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "trial": 1,
+      "mode": "framed",
+      "original_accept": true,
+      "alternate_accept": false,
+      "same_bytes": false
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "trial": 2,
+      "mode": "concat",
+      "original_accept": true,
+      "alternate_accept": true,
+      "same_bytes": true
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "trial": 2,
+      "mode": "framed",
+      "original_accept": true,
+      "alternate_accept": false,
+      "same_bytes": false
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "trial": 3,
+      "mode": "concat",
+      "original_accept": true,
+      "alternate_accept": true,
+      "same_bytes": true
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "trial": 3,
+      "mode": "framed",
+      "original_accept": true,
+      "alternate_accept": false,
+      "same_bytes": false
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "trial": 4,
+      "mode": "concat",
+      "original_accept": true,
+      "alternate_accept": true,
+      "same_bytes": true
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "trial": 4,
+      "mode": "framed",
+      "original_accept": true,
+      "alternate_accept": false,
+      "same_bytes": false
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "trial": 5,
+      "mode": "concat",
+      "original_accept": true,
+      "alternate_accept": true,
+      "same_bytes": true
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "trial": 5,
+      "mode": "framed",
+      "original_accept": true,
+      "alternate_accept": false,
+      "same_bytes": false
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "trial": 6,
+      "mode": "concat",
+      "original_accept": true,
+      "alternate_accept": true,
+      "same_bytes": true
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "trial": 6,
+      "mode": "framed",
+      "original_accept": true,
+      "alternate_accept": false,
+      "same_bytes": false
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "trial": 7,
+      "mode": "concat",
+      "original_accept": true,
+      "alternate_accept": true,
+      "same_bytes": true
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "trial": 7,
+      "mode": "framed",
+      "original_accept": true,
+      "alternate_accept": false,
+      "same_bytes": false
+    }
+  ],
+  "framing": {
+    "pairs": 961,
+    "concat_unique": 511,
+    "framed_unique": 961
+  },
+  "scope": "synthetic only; provider keys and random challenges not logged"
+}

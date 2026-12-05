@@ -1,0 +1,25 @@
+Python 3.13.5
+OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)
+
+$ python test_combiner.py
+test_bound_each_field (__main__.Tests.test_bound_each_field) ... ok
+test_bound_stable (__main__.Tests.test_bound_stable) ... ok
+test_frame_roundtrip (__main__.Tests.test_frame_roundtrip) ... ok
+test_frame_trailing (__main__.Tests.test_frame_trailing) ... ok
+test_frame_truncated (__main__.Tests.test_frame_truncated) ... ok
+test_framing_exhaustive (__main__.Tests.test_framing_exhaustive) ... ok
+test_hash_counterexample (__main__.Tests.test_hash_counterexample) ... ok
+test_raw_kem (__main__.Tests.test_raw_kem) ... ok
+test_raw_signatures (__main__.Tests.test_raw_signatures) ... ok
+test_weak_alias (__main__.Tests.test_weak_alias) ... ok
+test_weak_malformed (__main__.Tests.test_weak_malformed) ... ok
+test_wrong_key_length (__main__.Tests.test_wrong_key_length) ... ok
+test_wrong_mode (__main__.Tests.test_wrong_mode) ... ok
+test_xor_counterexample_both_orders (__main__.Tests.test_xor_counterexample_both_orders) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.004s
+
+OK
+
+Independent rerun: raw.json byte-identical (outcome flags only; actual test keys and signatures differ).

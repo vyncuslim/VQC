@@ -1,0 +1,16 @@
+Python 3.13.5
+Linux x86_64
+test_balanced_no_dc (test_dense_fourier.TestDenseFourier.test_balanced_no_dc) ... ok
+test_bitword_scores (test_dense_fourier.TestDenseFourier.test_bitword_scores) ... ok
+test_exact_marginal_all_2bit_functions (test_dense_fourier.TestDenseFourier.test_exact_marginal_all_2bit_functions) ... ok
+test_exact_marginal_selected_3bit_functions (test_dense_fourier.TestDenseFourier.test_exact_marginal_selected_3bit_functions) ... ok
+test_noiseless_recovery (test_dense_fourier.TestDenseFourier.test_noiseless_recovery) ... ok
+test_null_projection (test_dense_fourier.TestDenseFourier.test_null_projection) ... ok
+test_parseval_all_3_bit_functions (test_dense_fourier.TestDenseFourier.test_parseval_all_3_bit_functions) ... ok
+test_wrong_candidates_fair (test_dense_fourier.TestDenseFourier.test_wrong_candidates_fair) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.117s
+
+OK
+Independent repeat: byte-identical JSON
