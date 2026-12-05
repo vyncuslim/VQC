@@ -1,0 +1,413 @@
+{
+  "cases": [
+    {
+      "base_hex": "38c4946cab04acb5f13da6c5dae2d9b04a4688af107f489d41369ad6f43fde859a58e79d82a1a1e573ed4314ade6d026efba470d12ea195364b3343e116e778dec6dbdf3526cfc7fd8f4076e73c281b0b9cba0ef4385ab3476f1b74722e2b2c6ddd4bc4b00d1a000553119ef86f4155c40b914cafec5a4f2de557493fea960c7",
+      "dimension": 8,
+      "inputs": 256,
+      "positions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "rows": [
+        {
+          "balanced_bytes": 128,
+          "degree_histogram": {
+            "-1": 485,
+            "0": 475,
+            "7": 64
+          },
+          "round": 1,
+          "top_degree_components": 0,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 128,
+          "degree_histogram": {
+            "6": 3,
+            "7": 1021
+          },
+          "round": 2,
+          "top_degree_components": 0,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 128,
+          "degree_histogram": {
+            "6": 6,
+            "7": 1018
+          },
+          "round": 3,
+          "top_degree_components": 0,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 1,
+          "degree_histogram": {
+            "7": 499,
+            "8": 525
+          },
+          "round": 4,
+          "top_degree_components": 525,
+          "xor_hex": "0eb7eadb80a4ddb29deaf44d27a14492de3ab1b9747c745d72a4bebf5469783a19dd145bc521d1ff1197a264bb9634b96fc76c71268efaf91f4df83feb79890d5d19d9f1248859f01e89875d5b8ba3a25cec09cae2062fea6aa73085984fbe0285bd1872d217460475817949f99d62a706adbf7b899000eab5bf806e9bcbe258"
+        },
+        {
+          "balanced_bytes": 0,
+          "degree_histogram": {
+            "7": 503,
+            "8": 521
+          },
+          "round": 5,
+          "top_degree_components": 521,
+          "xor_hex": "324bb5d830c45457fbdf1c2f6fe6019e516cc1245126601f24bb23da135d39ff3be4eb5f1964bb6a1d8653d2d09da06ec7f9b3f0d71389cb1902515f6fd88fdbd456ff4a4f2018778838ffab14fd3b7719646c6ec323cc06e3dd4fed808db54a8b182eb7b554403629267f5d44d0d67dca8a1f2b017ec64d8e1820baae89a588"
+        },
+        {
+          "balanced_bytes": 0,
+          "degree_histogram": {
+            "6": 2,
+            "7": 486,
+            "8": 536
+          },
+          "round": 6,
+          "top_degree_components": 536,
+          "xor_hex": "43e13e6910056335d55fdf7c6c59e99832b9f5e9b9babf40f02292b7e5307bfb68412e7a5b039bf09979fa84344fd9b97b47c7732d7f1a8a34f393c9e54aca1decb9d0e4c1ae57ab8aaaf26efd32118e612c3f71801a1a6293ea1baffc0ff724dedbc66109e7fd5f8098d3512b34b686902445b9d3ad8c683b47d83ddc784b73"
+        },
+        {
+          "balanced_bytes": 0,
+          "degree_histogram": {
+            "7": 515,
+            "8": 509
+          },
+          "round": 7,
+          "top_degree_components": 509,
+          "xor_hex": "62bff72bc9dac9f053303c7d85c1b860f3ca805e1677fc91a32916b4333513f7c0c59a080a6d7c1b30a0f890bffd9a24455d744764f8b6895248de73348b87faa97dd7526a599b15100230951c4e8ddf72c4fc052ab67756b669f18e16af4418f1eba16cb74eb32cf05fd1a075c8ebf4c8e0b86be424d0544a7c4965332297e3"
+        },
+        {
+          "balanced_bytes": 1,
+          "degree_histogram": {
+            "6": 1,
+            "7": 523,
+            "8": 500
+          },
+          "round": 8,
+          "top_degree_components": 500,
+          "xor_hex": "58f3b7994a106d4adda5252cb30aebbcc21d820232167d5f2f213620d08d109262f646a1ab832dbbf60d0c7054b6da66aa291d5260de7e5f5b0477a23c3d81a5631565222c5ebe25ea173ae9fa8b7616c6611a0fba981c406165c9fc5f70f81f5f6b6f9083ef09e22ba8bf93ca5a9b1d37a1aa326e8516ed8c590d3c5aa30096"
+        }
+      ],
+      "seed": 202612050644
+    },
+    {
+      "base_hex": "bb1ba8bd486091560a30ed9faa57b404470524134abe2598e3d54f1d47abf95507283ca04a45e621953a2e6996689dae758dbcf4ec77a1e13bf01f2181699b7523a20c085fe4314446c809da571dd886d87eeeec09b9ee6d812ba7326d18c804dd13df3f9d2ea11f953b56a374b7357556b25306d5f3b2c11a2d00db0aedc08d",
+      "dimension": 16,
+      "inputs": 65536,
+      "positions": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "rows": [
+        {
+          "balanced_bytes": 128,
+          "degree_histogram": {
+            "-1": 499,
+            "0": 461,
+            "7": 64
+          },
+          "round": 1,
+          "top_degree_components": 0,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 128,
+          "degree_histogram": {
+            "14": 1024
+          },
+          "round": 2,
+          "top_degree_components": 0,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 128,
+          "degree_histogram": {
+            "14": 1024
+          },
+          "round": 3,
+          "top_degree_components": 0,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 0,
+          "degree_histogram": {
+            "15": 482,
+            "16": 542
+          },
+          "round": 4,
+          "top_degree_components": 542,
+          "xor_hex": "a488ac2a3f5ad75446d1396b2dfbbeed28cd94fb8fc818f585da3c59b47e0de3deef61c68efb23ed46ac6fcbe73042b6c05e4deeecfd773bb3980fcad2fce8f3cf8acf5ad9dc08e9d994bebc4a041e455cb8952640f6784acb6c5d2ed7d5b70b7856789a5e984d4010ddd9fc3e55e2dc3f9c32324c481581c98cfd65e7346903"
+        },
+        {
+          "balanced_bytes": 0,
+          "degree_histogram": {
+            "15": 471,
+            "16": 553
+          },
+          "round": 5,
+          "top_degree_components": 553,
+          "xor_hex": "46f1e68b7b6b9ae970465f8ae15e5e41631bfe4d7997bde1b4eb5cedf4fcdbbf78ecbb4e879f28e745385c67faf35db201c7c952271b825148fddadbd04375b95e78613c2270712622ed2f567435bd2553e8dfdd62ff44fbca706d3ce81f052a2df4ab354f86272ca8d13954c9f3c14b7cab0fb27f2f68cd137369fb25e1a740"
+        },
+        {
+          "balanced_bytes": 1,
+          "degree_histogram": {
+            "15": 517,
+            "16": 507
+          },
+          "round": 6,
+          "top_degree_components": 507,
+          "xor_hex": "4461ccdf7d878889b258f1daf789b290f1a89525e2c8f067d218d32bb0cfe3d6a8e1d7a18b2556de476629b2b18c2b57a14ed183161ef625e9b9acb456630b553ee96346008cb4d80b11dccbe858e7b479febed77bc9f1ac628094c482bbadfcb98e8f8b580739fae69087b2fa080c531332c0b29688cafe51102807b78cdd9c"
+        },
+        {
+          "balanced_bytes": 0,
+          "degree_histogram": {
+            "15": 506,
+            "16": 518
+          },
+          "round": 7,
+          "top_degree_components": 518,
+          "xor_hex": "41d1ea8ac62ed47e29c129a8196fa6af5cecfea751a346c76c6c054d4e4d18cca9c88e0b3e3727a85bfa500dc51bbb1d6ed193fdae77ef833653455be3af64cb2eec05630aa91fd8587021a57ce2cf87c60b6eb404290b2573e25b6e026b9f95bfec0bdc1cc1ddebeb97137149c9b2e1223b200671a93e0619f78ce070d37d05"
+        },
+        {
+          "balanced_bytes": 0,
+          "degree_histogram": {
+            "15": 501,
+            "16": 523
+          },
+          "round": 8,
+          "top_degree_components": 523,
+          "xor_hex": "e107eb39f9f589188a8ec86e410d7f1f24f708dac99ddea9f3584b394d9a9522738cdd6138c95d902560960c06e2c704708ab5672c23e59fd7395071ce1cb98e916daeb62fa6b8c7741b1ab5b54c1d68938e252f1f0d8a96cdf845cbbd7efc86737ea949ae317ed838c53129477cf1113c9d97c8efdc39d942ca84af49dd2b6d"
+        }
+      ],
+      "seed": 202612050645
+    },
+    {
+      "base_hex": "391ad87c981d56e76f454d6936414f1dddea0244c406364bcc54ff7296c6aeda3f8b3dc2cf210dd8e093fd44191882062855d2a22ba44c33e811ce740bb81f4f2a5fd70e085be8229b2d4017ff51dcfeea5a5f68c7f7d8b9241c7fe577957e55f6fba687d959f8f41938cac900c32173efe1e9d87f9270095cfd3450b518649d",
+      "dimension": 16,
+      "inputs": 65536,
+      "positions": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "rows": [
+        {
+          "balanced_bytes": 128,
+          "degree_histogram": {
+            "-1": 444,
+            "0": 452,
+            "7": 128
+          },
+          "round": 1,
+          "top_degree_components": 0,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 128,
+          "degree_histogram": {
+            "7": 1024
+          },
+          "round": 2,
+          "top_degree_components": 0,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 128,
+          "degree_histogram": {
+            "14": 1024
+          },
+          "round": 3,
+          "top_degree_components": 0,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 1,
+          "degree_histogram": {
+            "15": 523,
+            "16": 501
+          },
+          "round": 4,
+          "top_degree_components": 501,
+          "xor_hex": "e00043b0bcbad41d4d72a40480a781427b53024827dd0b47b29ccf6b8ecf979a2e90598784c59f3d9dafd6112cb16588d47881e73acb17ef4ce837cef967a17990dd1b2554f26c1b260a8738d0241cdfdae3cc3fa6c5bd25bf7394112713dbcbcd93568d961c609e02c2a6a5db03857915186d021a47797fca7c628245bfb14c"
+        },
+        {
+          "balanced_bytes": 0,
+          "degree_histogram": {
+            "15": 497,
+            "16": 527
+          },
+          "round": 5,
+          "top_degree_components": 527,
+          "xor_hex": "18d6e91912e2774fdd39daa51a3992051257ae3288761a0517f9ef49bf02d9cee4a205898a4b8ad7836fdc2c60fb75b60fe83b2ed7ddc36fec337797d5c4af2658fdff459f4126fdf9607194a19cf349e22e8c9d36b714a8a195b8d515502ebfeb6aa62ee42ef8ae6e846d11cf8a470fc147c879aa9aab5a057fc6907054514a"
+        },
+        {
+          "balanced_bytes": 0,
+          "degree_histogram": {
+            "15": 535,
+            "16": 489
+          },
+          "round": 6,
+          "top_degree_components": 489,
+          "xor_hex": "04d782c0a7176e1469d38fa7badbe7f839a21d221b198d339c8b8570e066d8042532e1841b5f34c43f6164e707279dac0c11ffc88f360927a2a1a4a457206107ce3ab2175a763069eb2ec2a9187f981db47b30ecc1d84686ef71f0327dbb2ba7b455e6e210f1f09ad522a64dd7a2310c75da3536ce63d80a901b4ab88852cb01"
+        },
+        {
+          "balanced_bytes": 3,
+          "degree_histogram": {
+            "15": 511,
+            "16": 513
+          },
+          "round": 7,
+          "top_degree_components": 513,
+          "xor_hex": "b8b8e917c9639d9dd16901c5261f56f091ce3c358f52211e909af4001d30b7d31265d9add8c0e7b5fc41c7c32d259e6f6bdf7bb6ed5d59efe740459c8d1ceb7210fcf8220dc76fbe282c1177c9f1075d0510831354a6663e3ce997b82cfe36f01711a0a4a90800ceac38a339395bd7ff030094a2b7df96ae9ef7b9080ab697a4"
+        },
+        {
+          "balanced_bytes": 0,
+          "degree_histogram": {
+            "15": 478,
+            "16": 546
+          },
+          "round": 8,
+          "top_degree_components": 546,
+          "xor_hex": "e32627bcf1aa3b6101b48f6bf94ae9bd37f5ab50f14206eab6828d2f6df6c301a86253051ab45f38e51cbf12163335c0d95cffeeb923ace39fce7e278a53dcdf3ffeb7dea0c6871cece04458d35708e4eb479783ba6459b05dc8629baefb9afb44533fc562ea02dfb8a6f45853ac3f761bda45ac969e4fff3f0a08ab439be357"
+        }
+      ],
+      "seed": 202612050646
+    },
+    {
+      "base_hex": "4f97aaba6a9c06596747fa5e445654fc2f626207ce671f58f335c3634b87079353a909a774ebb7ed60d07ed8aae91a788279aff44d853445459b95d374eff06b9ca84818cb05f5f957ba34dccd2dbffd540285b741f4bb8003d4bd01045eda786bfed475f45e1115c15f20b43188a43cc85e39fe112aeb242ebcb2c8e87961ee",
+      "dimension": 16,
+      "inputs": 65536,
+      "positions": [
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          11
+        ]
+      ],
+      "rows": [
+        {
+          "balanced_bytes": 128,
+          "degree_histogram": {
+            "-1": 474,
+            "0": 422,
+            "7": 128
+          },
+          "round": 1,
+          "top_degree_components": 0,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 128,
+          "degree_histogram": {
+            "7": 1024
+          },
+          "round": 2,
+          "top_degree_components": 0,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 128,
+          "degree_histogram": {
+            "14": 1024
+          },
+          "round": 3,
+          "top_degree_components": 0,
+          "xor_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "balanced_bytes": 1,
+          "degree_histogram": {
+            "15": 508,
+            "16": 516
+          },
+          "round": 4,
+          "top_degree_components": 516,
+          "xor_hex": "6371229e8c51c59b24c443120aa49699d374eabdfb0a5a7ebab8f91912f545de148b8976db402cf0bd7487abb59fa58c9cbf00dee94e1d746467b7ac37d896dc6c54b8dd4588dd11276332bf8e1e1499c6514ec6e1ba9f77ba1ab27b299937bac2893a27a618d915edc62bf8d460f4c10951b19803c3396b5e0274fc389d9da9"
+        },
+        {
+          "balanced_bytes": 0,
+          "degree_histogram": {
+            "15": 504,
+            "16": 520
+          },
+          "round": 5,
+          "top_degree_components": 520,
+          "xor_hex": "f490fa699da4cabe53e079f3bada0786b1adf2e45e6d224445bd54162221e0434483ecc104e1a953e4a11ff4f88c1e6afe1cc6b860dc6b36b33270d9acd97d9e679ffb4af4f9c34f83f28a42f0d3d77228d1b1cd6562567497644c6556a1239dcafb20cea5e93667df810d424f91d315264c05ebaa09faf0fb66d4b8f511d6ec"
+        },
+        {
+          "balanced_bytes": 1,
+          "degree_histogram": {
+            "15": 464,
+            "16": 560
+          },
+          "round": 6,
+          "top_degree_components": 560,
+          "xor_hex": "60fb686b5f85aedbd6d85e4cebe20a2993b154106edbc1dfe0e4dc7dbf7f00b35166f9dbbe644af27e9d2e6f13aef125f9cd201e3fded3b53cb79a91921383a00bd37af173ae79a7e5157ba66b28b8fc3943cd70597e1ea1655bfb5cfb15f02daf6b19a3af1fa759134f11b9c8820c3bb7a770f3eeb863e6a9e9b26a7eba781a"
+        },
+        {
+          "balanced_bytes": 1,
+          "degree_histogram": {
+            "15": 554,
+            "16": 470
+          },
+          "round": 7,
+          "top_degree_components": 470,
+          "xor_hex": "e5b4fd5a1f7971859f48b0d34bb8aeb6800329486204af862875cddd672a72e1c7404067135729511a00a1c87fa4354c4d6ea282ec4929055de628835ad770d904537889243ee2172690af425426f1dc6951c05a222e33c2841eeacbe9075960b2172fc993220dd4b8210c49cf1ac440552f901e3ed37e8023c61f0947fec1bd"
+        },
+        {
+          "balanced_bytes": 1,
+          "degree_histogram": {
+            "15": 525,
+            "16": 499
+          },
+          "round": 8,
+          "top_degree_components": 499,
+          "xor_hex": "c4e252b40b713e655c0987fe04db5c90dffa31bb53ee62e12a3ffd1bf400615f75b8191f7e85ac04249931ee5099591fa2a87855b0fabb12b845a5c16732c43714a8ae7680838647403f0870e0e63ef3ec049ca12b31e7b80deb386bd2ce103c3549e4de72591d20f40793f1bdff26cdb83ad06ec178870ecee078534094bd0c"
+        }
+      ],
+      "seed": 202612050647
+    }
+  ],
+  "controls": [
+    {
+      "degree_histogram": {
+        "6": 2,
+        "7": 501,
+        "8": 521
+      },
+      "k": 8
+    },
+    {
+      "degree_histogram": {
+        "15": 517,
+        "16": 507
+      },
+      "k": 16
+    }
+  ],
+  "inputs": 196864,
+  "round_evaluations": 1574912,
+  "scalar_crosschecks": 150,
+  "seed": 202612050644
+}

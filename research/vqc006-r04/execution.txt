@@ -1,0 +1,5 @@
+coupled_mq: second driver output byte-identical PASS
+rs_trapdoor: second driver output byte-identical PASS
+hash_degree: second driver output byte-identical PASS
+mq_quantum: second driver output byte-identical PASS
+R01 21/21; R02 17/17; R03 10/10; R04 14/14

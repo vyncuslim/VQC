@@ -1,0 +1,156 @@
+{
+  "k": 5,
+  "n": 12,
+  "p": 17,
+  "random_control_schur_ranks": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+  ],
+  "rows": [
+    {
+      "key": 0,
+      "private_decoder_calls": 8,
+      "private_linear_solves": 16,
+      "public_recoveries": 8,
+      "public_subsets_max": 205,
+      "public_subsets_min": 1,
+      "public_subsets_sum": 450,
+      "roundtrips": 8,
+      "schur_rank": 9
+    },
+    {
+      "key": 1,
+      "private_decoder_calls": 8,
+      "private_linear_solves": 16,
+      "public_recoveries": 8,
+      "public_subsets_max": 205,
+      "public_subsets_min": 1,
+      "public_subsets_sum": 534,
+      "roundtrips": 8,
+      "schur_rank": 9
+    },
+    {
+      "key": 2,
+      "private_decoder_calls": 8,
+      "private_linear_solves": 16,
+      "public_recoveries": 8,
+      "public_subsets_max": 331,
+      "public_subsets_min": 1,
+      "public_subsets_sum": 576,
+      "roundtrips": 8,
+      "schur_rank": 9
+    },
+    {
+      "key": 3,
+      "private_decoder_calls": 8,
+      "private_linear_solves": 16,
+      "public_recoveries": 8,
+      "public_subsets_max": 667,
+      "public_subsets_min": 1,
+      "public_subsets_sum": 1017,
+      "roundtrips": 8,
+      "schur_rank": 9
+    },
+    {
+      "key": 4,
+      "private_decoder_calls": 8,
+      "private_linear_solves": 16,
+      "public_recoveries": 8,
+      "public_subsets_max": 541,
+      "public_subsets_min": 1,
+      "public_subsets_sum": 1488,
+      "roundtrips": 8,
+      "schur_rank": 9
+    },
+    {
+      "key": 5,
+      "private_decoder_calls": 8,
+      "private_linear_solves": 16,
+      "public_recoveries": 8,
+      "public_subsets_max": 542,
+      "public_subsets_min": 16,
+      "public_subsets_sum": 2357,
+      "roundtrips": 8,
+      "schur_rank": 9
+    },
+    {
+      "key": 6,
+      "private_decoder_calls": 8,
+      "private_linear_solves": 16,
+      "public_recoveries": 8,
+      "public_subsets_max": 359,
+      "public_subsets_min": 1,
+      "public_subsets_sum": 918,
+      "roundtrips": 8,
+      "schur_rank": 9
+    },
+    {
+      "key": 7,
+      "private_decoder_calls": 8,
+      "private_linear_solves": 16,
+      "public_recoveries": 8,
+      "public_subsets_max": 416,
+      "public_subsets_min": 1,
+      "public_subsets_sum": 1164,
+      "roundtrips": 8,
+      "schur_rank": 9
+    },
+    {
+      "key": 8,
+      "private_decoder_calls": 8,
+      "private_linear_solves": 16,
+      "public_recoveries": 8,
+      "public_subsets_max": 541,
+      "public_subsets_min": 2,
+      "public_subsets_sum": 2012,
+      "roundtrips": 8,
+      "schur_rank": 9
+    },
+    {
+      "key": 9,
+      "private_decoder_calls": 8,
+      "private_linear_solves": 16,
+      "public_recoveries": 8,
+      "public_subsets_max": 541,
+      "public_subsets_min": 1,
+      "public_subsets_sum": 1268,
+      "roundtrips": 8,
+      "schur_rank": 9
+    },
+    {
+      "key": 10,
+      "private_decoder_calls": 8,
+      "private_linear_solves": 16,
+      "public_recoveries": 8,
+      "public_subsets_max": 436,
+      "public_subsets_min": 1,
+      "public_subsets_sum": 1102,
+      "roundtrips": 8,
+      "schur_rank": 9
+    },
+    {
+      "key": 11,
+      "private_decoder_calls": 8,
+      "private_linear_solves": 16,
+      "public_recoveries": 8,
+      "public_subsets_max": 338,
+      "public_subsets_min": 1,
+      "public_subsets_sum": 659,
+      "roundtrips": 8,
+      "schur_rank": 9
+    }
+  ],
+  "schur_bound": 9,
+  "seed": 202612050640,
+  "t": 3
+}

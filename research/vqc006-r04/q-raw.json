@@ -1,0 +1,80 @@
+{
+  "rows": [
+    {
+      "T_per_iteration": 840,
+      "T_total": 2520,
+      "basis_checks": 512,
+      "diffuser_counts": {
+        "CCX": 11,
+        "X": 16
+      },
+      "diffuser_h": 18,
+      "exhaustive_basis": true,
+      "ideal_known_m_iterations": 3,
+      "ideal_success": 0.9803523424770333,
+      "marked": 15,
+      "n": 8,
+      "o": 4,
+      "oracle_abstract_depth": 115,
+      "oracle_counts": {
+        "CCX": 109,
+        "CX": 34,
+        "X": 2
+      },
+      "qubits": 18,
+      "random_order_classical_mean": 16.0625,
+      "target": 7
+    },
+    {
+      "T_per_iteration": 2926,
+      "T_total": 17556,
+      "basis_checks": 8192,
+      "diffuser_counts": {
+        "CCX": 19,
+        "X": 24
+      },
+      "diffuser_h": 26,
+      "exhaustive_basis": true,
+      "ideal_known_m_iterations": 6,
+      "ideal_success": 0.9979202383715352,
+      "marked": 63,
+      "n": 12,
+      "o": 6,
+      "oracle_abstract_depth": 379,
+      "oracle_counts": {
+        "CCX": 399,
+        "CX": 78,
+        "X": 6
+      },
+      "qubits": 28,
+      "random_order_classical_mean": 64.015625,
+      "target": 28
+    },
+    {
+      "T_per_iteration": 7182,
+      "T_total": 86184,
+      "basis_checks": 1518,
+      "diffuser_counts": {
+        "CCX": 27,
+        "X": 32
+      },
+      "diffuser_h": 34,
+      "exhaustive_basis": false,
+      "ideal_known_m_iterations": 12,
+      "ideal_success": 0.999487470169746,
+      "marked": 251,
+      "n": 16,
+      "o": 8,
+      "oracle_abstract_depth": 925,
+      "oracle_counts": {
+        "CCX": 999,
+        "CX": 112,
+        "X": 4
+      },
+      "qubits": 38,
+      "random_order_classical_mean": 260.0674603174603,
+      "target": 231
+    }
+  ],
+  "seed": 202612050703
+}

@@ -1,0 +1,44 @@
+README.md: OK
+all-new-tests.txt: OK
+baseline-a.txt: OK
+baseline-b.txt: OK
+baseline-sha256.txt: OK
+baseline-tree-shas.txt: OK
+environment.txt: OK
+merkle_lamport.py: OK
+new-tests.txt: OK
+raw.json: OK
+reproducibility.txt: OK
+research-errors.txt: OK
+research-repeat-errors.txt: OK
+research.py: OK
+signature-raw.json: OK
+signature-tests.txt: OK
+test_merkle_lamport.py: OK
+test_research.py: OK
+test_burn_and_limit (test_merkle_lamport.Tests.test_burn_and_limit) ... ok
+test_full_signatures (test_merkle_lamport.Tests.test_full_signatures) ... ok
+test_invalid (test_merkle_lamport.Tests.test_invalid) ... ok
+test_reproducible (test_merkle_lamport.Tests.test_reproducible) ... ok
+test_rollback_forgery (test_merkle_lamport.Tests.test_rollback_forgery) ... ok
+test_active_bound (test_research.Tests.test_active_bound) ... ok
+test_balanced_walsh (test_research.Tests.test_balanced_walsh) ... ok
+test_box (test_research.Tests.test_box) ... ok
+test_collisions (test_research.Tests.test_collisions) ... ok
+test_gf (test_research.Tests.test_gf) ... ok
+test_mds_inverse (test_research.Tests.test_mds_inverse) ... ok
+test_mds_minors (test_research.Tests.test_mds_minors) ... ok
+test_pad (test_research.Tests.test_pad) ... ok
+test_permutation (test_research.Tests.test_permutation) ... ok
+test_projection (test_research.Tests.test_projection) ... ok
+test_reference_kem (test_research.Tests.test_reference_kem) ... ok
+test_reference_signatures (test_research.Tests.test_reference_signatures) ... ok
+test_reversible (test_research.Tests.test_reversible) ... ok
+test_sponge_vectors (test_research.Tests.test_sponge_vectors) ... ok
+test_transaction_boundary (test_research.Tests.test_transaction_boundary) ... ok
+test_unbalanced (test_research.Tests.test_unbalanced) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.348s
+
+OK
