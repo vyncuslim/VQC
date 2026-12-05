@@ -1,0 +1,8 @@
+Python 3.13.5
+gcc (Debian 14.2.0-19) 14.2.0
+OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)
+Linux x86_64
+nproc=5
+memory.max=4294967296
+CPU quota=400000 100000
+cryptography=46.0.4

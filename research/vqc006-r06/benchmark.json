@@ -1,0 +1,26 @@
+{
+  "C-hash-1024": {
+    "bytes_per_second": 7085314.154718456,
+    "digest_check": "99bcf0b7777c811848727d2aadeec4b5d4e670a62b481382fd7b9e9df3cae3cb",
+    "iterations": 3000,
+    "seconds": 0.4335728710002513
+  },
+  "C-permutation": {
+    "bytes_per_second": 13684575.620924719,
+    "digest_check": "9b0dcf90bcfc2f7740e5495bd758e49ee3b91dc13f307e66e0714873480f7c54",
+    "iterations": 10000,
+    "seconds": 0.093535965999763
+  },
+  "Python-hash-1024": {
+    "bytes_per_second": 74403.31682431277,
+    "digest_check": "99bcf0b7777c811848727d2aadeec4b5d4e670a62b481382fd7b9e9df3cae3cb",
+    "iterations": 50,
+    "seconds": 0.6881413649998649
+  },
+  "Python-permutation": {
+    "bytes_per_second": 147720.61323363447,
+    "digest_check": "9b0dcf90bcfc2f7740e5495bd758e49ee3b91dc13f307e66e0714873480f7c54",
+    "iterations": 100,
+    "seconds": 0.0866500600004656
+  }
+}

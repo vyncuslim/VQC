@@ -1,0 +1,22 @@
+test_correctness_and_public_attack (test_r02.CodeTests.test_correctness_and_public_attack) ... ok
+test_distance (test_r02.CodeTests.test_distance) ... ok
+test_rejected_candidate (test_r02.CodeTests.test_rejected_candidate) ... ok
+test_rejection (test_r02.CodeTests.test_rejection) ... ok
+test_inverse_and_vectors (test_r02.HashTests.test_inverse_and_vectors) ... ok
+test_reduced_round_evidence (test_r02.HashTests.test_reduced_round_evidence) ... ok
+test_three_round_integral (test_r02.HashTests.test_three_round_integral) ... ok
+test_two_round_integral (test_r02.HashTests.test_two_round_integral) ... ok
+test_channel (test_r02.MathTests.test_channel) ... ok
+test_dictator (test_r02.MathTests.test_dictator) ... ok
+test_limits (test_r02.MathTests.test_limits) ... ok
+test_parity (test_r02.MathTests.test_parity) ... ok
+test_counts (test_r02.QuantumTests.test_counts) ... ok
+test_oracle (test_r02.QuantumTests.test_oracle) ... ok
+test_anchor (test_r02.SigTests.test_anchor) ... ok
+test_parse (test_r02.SigTests.test_parse) ... ok
+test_real_reference_evidence (test_r02.SigTests.test_real_reference_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.411s
+
+OK

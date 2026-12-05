@@ -1,0 +1,27 @@
+test_c_permutation (test_r06.TestHash.test_c_permutation) ... ok
+test_hash_length_domain (test_r06.TestHash.test_hash_length_domain) ... ok
+test_invalid_c (test_r06.TestHash.test_invalid_c) ... ok
+test_padding_boundaries (test_r06.TestHash.test_padding_boundaries) ... ok
+test_quadratic_encoding (test_r06.TestHash.test_quadratic_encoding) ... ok
+test_quadratic_rank_controls (test_r06.TestHash.test_quadratic_rank_controls) ... ok
+test_even_arity_ambiguity (test_r06.TestMath.test_even_arity_ambiguity) ... ok
+test_fourier_balance (test_r06.TestMath.test_fourier_balance) ... ok
+test_graph_components (test_r06.TestMath.test_graph_components) ... ok
+test_graph_impossible (test_r06.TestMath.test_graph_impossible) ... ok
+test_inconsistent_xor (test_r06.TestMath.test_inconsistent_xor) ... ok
+test_subset_data (test_r06.TestMath.test_subset_data) ... ok
+test_subset_exact_count (test_r06.TestMath.test_subset_exact_count) ... ok
+test_universal_hash_tv (test_r06.TestMath.test_universal_hash_tv) ... ok
+test_xor_solve (test_r06.TestMath.test_xor_solve) ... ok
+test_quantum_oracle (test_r06.TestPrimitives.test_quantum_oracle) ... ok
+test_quantum_resource_records (test_r06.TestPrimitives.test_quantum_resource_records) ... ok
+test_signature_exposure (test_r06.TestPrimitives.test_signature_exposure) ... ok
+test_signature_strict (test_r06.TestPrimitives.test_signature_strict) ... ok
+test_subset_indices (test_r06.TestPrimitives.test_subset_indices) ... ok
+test_trapdoor_cpa_records (test_r06.TestPrimitives.test_trapdoor_cpa_records) ... ok
+test_trapdoor_exhaustive_small (test_r06.TestPrimitives.test_trapdoor_exhaustive_small) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.336s
+
+OK

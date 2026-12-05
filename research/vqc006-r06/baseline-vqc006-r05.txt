@@ -1,0 +1,20 @@
+test_birthday (test_r05.Tests.test_birthday) ... ok
+test_equation_masks (test_r05.Tests.test_equation_masks) ... ok
+test_hash_masks (test_r05.Tests.test_hash_masks) ... ok
+test_hash_raw (test_r05.Tests.test_hash_raw) ... ok
+test_hash_summary (test_r05.Tests.test_hash_summary) ... ok
+test_inverse (test_r05.Tests.test_inverse) ... ok
+test_matrix_raw (test_r05.Tests.test_matrix_raw) ... ok
+test_nullspace_exhaustive (test_r05.Tests.test_nullspace_exhaustive) ... ok
+test_oracle_all_basis (test_r05.Tests.test_oracle_all_basis) ... ok
+test_public_word_coordinates (test_r05.Tests.test_public_word_coordinates) ... ok
+test_q_raw (test_r05.Tests.test_q_raw) ... ok
+test_signature_raw (test_r05.Tests.test_signature_raw) ... ok
+test_stateless_signature (test_r05.Tests.test_stateless_signature) ... ok
+test_tensor_raw (test_r05.Tests.test_tensor_raw) ... ok
+test_tensor_rearrangement (test_r05.Tests.test_tensor_rearrangement) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.022s
+
+OK

@@ -1,0 +1,15 @@
+test_archived_families (test_r03.IntegralTests.test_archived_families) ... ok
+test_fresh_complete_column (test_r03.IntegralTests.test_fresh_complete_column) ... ok
+test_fullwidth_negative_control (test_r03.IntegralTests.test_fullwidth_negative_control) ... ok
+test_scalar (test_r03.IntegralTests.test_scalar) ... ok
+test_and_example (test_r03.MathTests.test_and_example) ... ok
+test_balanced (test_r03.MathTests.test_balanced) ... ok
+test_constant_and_full_noise (test_r03.MathTests.test_constant_and_full_noise) ... ok
+test_exhaustive_reproduce (test_r03.MathTests.test_exhaustive_reproduce) ... ok
+test_negative_coefficient (test_r03.MathTests.test_negative_coefficient) ... ok
+test_parseval (test_r03.MathTests.test_parseval) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.007s
+
+OK

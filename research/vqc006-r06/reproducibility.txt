@@ -1,0 +1,6 @@
+math_screen.py -> math-raw.json: byte-identical
+hash_crosscheck.py -> hash-raw.json: byte-identical
+quadratic_screen.py -> quadratic-raw.json: byte-identical
+trapdoor_control.py -> trapdoor-raw.json: byte-identical
+few_time.py -> sig-raw.json: byte-identical
+quantum_subset.py -> q-raw.json: byte-identical

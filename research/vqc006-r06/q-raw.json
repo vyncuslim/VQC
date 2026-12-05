@@ -1,0 +1,175 @@
+{
+  "rows": [
+    {
+      "T_per_iteration": 294,
+      "T_total": 294,
+      "b": 3,
+      "basis_checks": 32,
+      "classical_mitm_entries": 8,
+      "diffuser_H": 10,
+      "diffuser_gate_counts": {
+        "CCX": 3,
+        "X": 8
+      },
+      "grover_iterations": 1,
+      "ideal_known_M_success": 0.8437500000000002,
+      "n": 4,
+      "oracle_abstract_depth": 53,
+      "oracle_gate_counts": {
+        "CCX": 39,
+        "CX": 16,
+        "X": 6
+      },
+      "qubits": 9,
+      "solutions": 6,
+      "target": 0,
+      "weights": [
+        7,
+        1,
+        7,
+        1
+      ]
+    },
+    {
+      "T_per_iteration": 1554,
+      "T_total": 4662,
+      "b": 5,
+      "basis_checks": 128,
+      "classical_mitm_entries": 16,
+      "diffuser_H": 14,
+      "diffuser_gate_counts": {
+        "CCX": 7,
+        "X": 12
+      },
+      "grover_iterations": 3,
+      "ideal_known_M_success": 0.9613189697265625,
+      "n": 6,
+      "oracle_abstract_depth": 223,
+      "oracle_gate_counts": {
+        "CCX": 215,
+        "CX": 34,
+        "X": 4
+      },
+      "qubits": 15,
+      "solutions": 4,
+      "target": 26,
+      "weights": [
+        22,
+        10,
+        19,
+        27,
+        7,
+        24
+      ]
+    },
+    {
+      "T_per_iteration": 8218,
+      "T_total": 57526,
+      "b": 8,
+      "basis_checks": 512,
+      "classical_mitm_entries": 32,
+      "diffuser_H": 18,
+      "diffuser_gate_counts": {
+        "CCX": 11,
+        "X": 16
+      },
+      "grover_iterations": 7,
+      "ideal_known_M_success": 0.9968460471843464,
+      "n": 8,
+      "oracle_abstract_depth": 1171,
+      "oracle_gate_counts": {
+        "CCX": 1163,
+        "CX": 62,
+        "X": 6
+      },
+      "qubits": 23,
+      "solutions": 3,
+      "target": 229,
+      "weights": [
+        66,
+        93,
+        105,
+        125,
+        130,
+        91,
+        93,
+        72
+      ]
+    },
+    {
+      "T_per_iteration": 40712,
+      "T_total": 1017800,
+      "b": 12,
+      "basis_checks": 2048,
+      "classical_mitm_entries": 64,
+      "diffuser_H": 22,
+      "diffuser_gate_counts": {
+        "CCX": 15,
+        "X": 20
+      },
+      "grover_iterations": 25,
+      "ideal_known_M_success": 0.9994612447444079,
+      "n": 10,
+      "oracle_abstract_depth": 5855,
+      "oracle_gate_counts": {
+        "CCX": 5801,
+        "CX": 122,
+        "X": 10
+      },
+      "qubits": 33,
+      "solutions": 1,
+      "target": 3411,
+      "weights": [
+        46,
+        3119,
+        1836,
+        475,
+        4045,
+        1176,
+        778,
+        459,
+        3423,
+        2633
+      ]
+    },
+    {
+      "T_per_iteration": 104664,
+      "T_total": 5233200,
+      "b": 16,
+      "basis_checks": 8192,
+      "classical_mitm_entries": 128,
+      "diffuser_H": 26,
+      "diffuser_gate_counts": {
+        "CCX": 19,
+        "X": 24
+      },
+      "grover_iterations": 50,
+      "ideal_known_M_success": 0.9999453461091142,
+      "n": 12,
+      "oracle_abstract_depth": 15051,
+      "oracle_gate_counts": {
+        "CCX": 14933,
+        "CX": 192,
+        "X": 14
+      },
+      "qubits": 43,
+      "solutions": 1,
+      "target": 63938,
+      "weights": [
+        59019,
+        38787,
+        48239,
+        29318,
+        55049,
+        1656,
+        1348,
+        21724,
+        36317,
+        6492,
+        12197,
+        14252
+      ]
+    }
+  ],
+  "seed": 202612050610
+}
