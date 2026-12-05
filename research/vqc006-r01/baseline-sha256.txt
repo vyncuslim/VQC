@@ -1,0 +1,64 @@
+=== research/local-20261205-r01 ===
+README.md: OK
+dense_fourier.py: OK
+test_dense_fourier.py: OK
+raw.json: OK
+execution.txt: OK
+=== research/local-20261205-r02 ===
+README.md: OK
+ring_shear.py: OK
+test_ring_shear.py: OK
+raw.json: OK
+execution.txt: OK
+=== research/local-20261205-r03 ===
+README.md: OK
+combiner.py: OK
+test_combiner.py: OK
+raw.json: OK
+execution.txt: OK
+=== research/local-20261205-r04 ===
+README.md: OK
+quorum.py: OK
+test_quorum.py: OK
+experiment.py: OK
+execution.txt: OK
+raw.json: OK
+initial-resource-warning.txt: OK
+=== research/local-20261205-r05 ===
+README.md: OK
+mq_oracle.py: OK
+test_mq_oracle.py: OK
+raw.json: OK
+execution.txt: OK
+=== research/local-20261205-r06 ===
+README.md: OK
+bent_lift.py: OK
+test_bent_lift.py: OK
+raw.json: OK
+execution.txt: OK
+=== research/local-20261205-r07 ===
+README.md: OK
+tensor_spn.py: OK
+test_tensor_spn.py: OK
+raw.json: OK
+execution.txt: OK
+=== research/local-20261205-r08 ===
+README.md: OK
+block_decode.py: OK
+test_block_decode.py: OK
+raw.json: OK
+execution.txt: OK
+=== research/local-20261205-r09 ===
+README.md: OK
+nonlinear_fiber.py: OK
+test_nonlinear_fiber.py: OK
+raw.json: OK
+execution.txt: OK
+prior-check.txt: OK
+=== research/local-20261205-r10 ===
+README.md: OK
+fault_cost.py: OK
+test_fault_cost.py: OK
+raw.json: OK
+execution.txt: OK
+prior-check.txt: OK

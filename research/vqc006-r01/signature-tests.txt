@@ -1,0 +1,10 @@
+test_burn_and_limit (test_merkle_lamport.Tests.test_burn_and_limit) ... ok
+test_full_signatures (test_merkle_lamport.Tests.test_full_signatures) ... ok
+test_invalid (test_merkle_lamport.Tests.test_invalid) ... ok
+test_reproducible (test_merkle_lamport.Tests.test_reproducible) ... ok
+test_rollback_forgery (test_merkle_lamport.Tests.test_rollback_forgery) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.155s
+
+OK

@@ -1,0 +1,155 @@
+{
+  "burned_index": 7,
+  "exhaustion_rejected": true,
+  "full_bits": 256,
+  "height": 4,
+  "seed": 202612050602,
+  "signatures": [
+    {
+      "altered_rejected": true,
+      "bytes": 16516,
+      "index": 0,
+      "truncated_rejected": true,
+      "valid": true,
+      "wrong_context_rejected": true,
+      "wrong_message_rejected": true
+    },
+    {
+      "altered_rejected": true,
+      "bytes": 16516,
+      "index": 1,
+      "truncated_rejected": true,
+      "valid": true,
+      "wrong_context_rejected": true,
+      "wrong_message_rejected": true
+    },
+    {
+      "altered_rejected": true,
+      "bytes": 16516,
+      "index": 2,
+      "truncated_rejected": true,
+      "valid": true,
+      "wrong_context_rejected": true,
+      "wrong_message_rejected": true
+    },
+    {
+      "altered_rejected": true,
+      "bytes": 16516,
+      "index": 3,
+      "truncated_rejected": true,
+      "valid": true,
+      "wrong_context_rejected": true,
+      "wrong_message_rejected": true
+    },
+    {
+      "altered_rejected": true,
+      "bytes": 16516,
+      "index": 4,
+      "truncated_rejected": true,
+      "valid": true,
+      "wrong_context_rejected": true,
+      "wrong_message_rejected": true
+    },
+    {
+      "altered_rejected": true,
+      "bytes": 16516,
+      "index": 5,
+      "truncated_rejected": true,
+      "valid": true,
+      "wrong_context_rejected": true,
+      "wrong_message_rejected": true
+    },
+    {
+      "altered_rejected": true,
+      "bytes": 16516,
+      "index": 6,
+      "truncated_rejected": true,
+      "valid": true,
+      "wrong_context_rejected": true,
+      "wrong_message_rejected": true
+    },
+    {
+      "altered_rejected": true,
+      "bytes": 16516,
+      "index": 8,
+      "truncated_rejected": true,
+      "valid": true,
+      "wrong_context_rejected": true,
+      "wrong_message_rejected": true
+    },
+    {
+      "altered_rejected": true,
+      "bytes": 16516,
+      "index": 9,
+      "truncated_rejected": true,
+      "valid": true,
+      "wrong_context_rejected": true,
+      "wrong_message_rejected": true
+    },
+    {
+      "altered_rejected": true,
+      "bytes": 16516,
+      "index": 10,
+      "truncated_rejected": true,
+      "valid": true,
+      "wrong_context_rejected": true,
+      "wrong_message_rejected": true
+    },
+    {
+      "altered_rejected": true,
+      "bytes": 16516,
+      "index": 11,
+      "truncated_rejected": true,
+      "valid": true,
+      "wrong_context_rejected": true,
+      "wrong_message_rejected": true
+    },
+    {
+      "altered_rejected": true,
+      "bytes": 16516,
+      "index": 12,
+      "truncated_rejected": true,
+      "valid": true,
+      "wrong_context_rejected": true,
+      "wrong_message_rejected": true
+    },
+    {
+      "altered_rejected": true,
+      "bytes": 16516,
+      "index": 13,
+      "truncated_rejected": true,
+      "valid": true,
+      "wrong_context_rejected": true,
+      "wrong_message_rejected": true
+    },
+    {
+      "altered_rejected": true,
+      "bytes": 16516,
+      "index": 14,
+      "truncated_rejected": true,
+      "valid": true,
+      "wrong_context_rejected": true,
+      "wrong_message_rejected": true
+    },
+    {
+      "altered_rejected": true,
+      "bytes": 16516,
+      "index": 15,
+      "truncated_rejected": true,
+      "valid": true,
+      "wrong_context_rejected": true,
+      "wrong_message_rejected": true
+    }
+  ],
+  "toy_reuse": {
+    "attack": {
+      "attempts": 125,
+      "different_message": true,
+      "forged": true,
+      "overlap": 5
+    },
+    "bits": 8,
+    "originals_valid": true,
+    "same_index": true
+  }
+}

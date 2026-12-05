@@ -1,0 +1,86 @@
+=== research/local-20261205-r06 ===
+test_alt_rank_even (test_bent_lift.TestBentLift.test_alt_rank_even) ... ok
+test_basis_correctness (test_bent_lift.TestBentLift.test_basis_correctness) ... ok
+test_basis_error_equivalence (test_bent_lift.TestBentLift.test_basis_error_equivalence) ... ok
+test_dual_expectation_exhaustive (test_bent_lift.TestBentLift.test_dual_expectation_exhaustive) ... ok
+test_exact_tv_against_enum (test_bent_lift.TestBentLift.test_exact_tv_against_enum) ... ok
+test_noisy_basis_rejects_inconsistent_rows (test_bent_lift.TestBentLift.test_noisy_basis_rejects_inconsistent_rows) ... ok
+test_pair_lift_exhaustive (test_bent_lift.TestBentLift.test_pair_lift_exhaustive) ... ok
+test_rank_support (test_bent_lift.TestBentLift.test_rank_support) ... ok
+test_uniform_diagonal_exact (test_bent_lift.TestBentLift.test_uniform_diagonal_exact) ... ok
+test_walsh_bent (test_bent_lift.TestBentLift.test_walsh_bent) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.053s
+
+OK
+RETURN 0
+=== research/local-20261205-r07 ===
+test_box_selection (test_tensor_spn.Screening.test_box_selection) ... ok
+test_collision_counts (test_tensor_spn.Screening.test_collision_counts) ... ok
+test_exact_path_probability (test_tensor_spn.Screening.test_exact_path_probability) ... ok
+test_exact_table (test_tensor_spn.Screening.test_exact_table) ... ok
+test_groups_partition (test_tensor_spn.Screening.test_groups_partition) ... ok
+test_inverse (test_tensor_spn.Screening.test_inverse) ... ok
+test_path_records (test_tensor_spn.Screening.test_path_records) ... ok
+test_single_transition (test_tensor_spn.Screening.test_single_transition) ... ok
+test_support (test_tensor_spn.Screening.test_support) ... ok
+test_walsh (test_tensor_spn.Screening.test_walsh) ... ok
+test_wide_records (test_tensor_spn.Screening.test_wide_records) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.097s
+
+OK
+RETURN 0
+=== research/local-20261205-r08 ===
+test_basis (test_block_decode.TestBlockDecode.test_basis) ... ok
+test_exact_exhaustive (test_block_decode.TestBlockDecode.test_exact_exhaustive) ... ok
+test_loops_and_coloops (test_block_decode.TestBlockDecode.test_loops_and_coloops) ... ok
+test_minimum_counts (test_block_decode.TestBlockDecode.test_minimum_counts) ... ok
+test_outside_span (test_block_decode.TestBlockDecode.test_outside_span) ... ok
+test_permutation_and_row_mix (test_block_decode.TestBlockDecode.test_permutation_and_row_mix) ... ok
+test_rank_cap (test_block_decode.TestBlockDecode.test_rank_cap) ... ok
+test_recorded_results (test_block_decode.TestBlockDecode.test_recorded_results) ... ok
+test_scrambled_partition (test_block_decode.TestBlockDecode.test_scrambled_partition) ... ok
+test_zero_syndrome (test_block_decode.TestBlockDecode.test_zero_syndrome) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.014s
+
+OK
+RETURN 0
+=== research/local-20261205-r09 ===
+test_affine_quotient_exhaustive (test_nonlinear_fiber.Tests.test_affine_quotient_exhaustive) ... ok
+test_all_preimages (test_nonlinear_fiber.Tests.test_all_preimages) ... ok
+test_bad_target (test_nonlinear_fiber.Tests.test_bad_target) ... ok
+test_basis (test_nonlinear_fiber.Tests.test_basis) ... ok
+test_exact_span_and_degree (test_nonlinear_fiber.Tests.test_exact_span_and_degree) ... ok
+test_full_rank_control (test_nonlinear_fiber.Tests.test_full_rank_control) ... ok
+test_gray (test_nonlinear_fiber.Tests.test_gray) ... ok
+test_invertible (test_nonlinear_fiber.Tests.test_invertible) ... ok
+test_kernel (test_nonlinear_fiber.Tests.test_kernel) ... ok
+test_permutation (test_nonlinear_fiber.Tests.test_permutation) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.012s
+
+OK
+RETURN 0
+=== research/local-20261205-r10 ===
+test_disjoint_parallel (test_fault_cost.Tests.test_disjoint_parallel) ... ok
+test_distance_minimal (test_fault_cost.Tests.test_distance_minimal) ... ok
+test_grover (test_fault_cost.Tests.test_grover) ... ok
+test_invalid (test_fault_cost.Tests.test_invalid) ... ok
+test_magic_budget (test_fault_cost.Tests.test_magic_budget) ... ok
+test_monotonic_error (test_fault_cost.Tests.test_monotonic_error) ... ok
+test_prior_counts_and_all_models (test_fault_cost.Tests.test_prior_counts_and_all_models) ... ok
+test_slots (test_fault_cost.Tests.test_slots) ... ok
+test_toffoli (test_fault_cost.Tests.test_toffoli) ... ok
+test_wire_dependencies (test_fault_cost.Tests.test_wire_dependencies) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.006s
+
+OK
+RETURN 0

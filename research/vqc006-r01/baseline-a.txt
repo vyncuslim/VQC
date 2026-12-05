@@ -1,0 +1,95 @@
+=== research/local-20261205-r01 ===
+test_balanced_no_dc (test_dense_fourier.TestDenseFourier.test_balanced_no_dc) ... ok
+test_bitword_scores (test_dense_fourier.TestDenseFourier.test_bitword_scores) ... ok
+test_exact_marginal_all_2bit_functions (test_dense_fourier.TestDenseFourier.test_exact_marginal_all_2bit_functions) ... ok
+test_exact_marginal_selected_3bit_functions (test_dense_fourier.TestDenseFourier.test_exact_marginal_selected_3bit_functions) ... ok
+test_noiseless_recovery (test_dense_fourier.TestDenseFourier.test_noiseless_recovery) ... ok
+test_null_projection (test_dense_fourier.TestDenseFourier.test_null_projection) ... ok
+test_parseval_all_3_bit_functions (test_dense_fourier.TestDenseFourier.test_parseval_all_3_bit_functions) ... ok
+test_wrong_candidates_fair (test_dense_fourier.TestDenseFourier.test_wrong_candidates_fair) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.106s
+
+OK
+RETURN 0
+=== research/local-20261205-r02 ===
+test_exact_full_width_certificate (test_ring_shear.TestSieve.test_exact_full_width_certificate) ... ok
+test_exhaustive_inverse (test_ring_shear.TestSieve.test_exhaustive_inverse) ... ok
+test_explicit_affine_invariants (test_ring_shear.TestSieve.test_explicit_affine_invariants) ... ok
+test_full_width_inverse (test_ring_shear.TestSieve.test_full_width_inverse) ... ok
+test_locality (test_ring_shear.TestSieve.test_locality) ... ok
+test_pack (test_ring_shear.TestSieve.test_pack) ... ok
+test_paired_each_shear (test_ring_shear.TestSieve.test_paired_each_shear) ... ok
+test_rank_primitive (test_ring_shear.TestSieve.test_rank_primitive) ... ok
+test_raw_certificates (test_ring_shear.TestSieve.test_raw_certificates) ... ok
+test_rotated_each_shear (test_ring_shear.TestSieve.test_rotated_each_shear) ... ok
+test_small_exhaustive_rank (test_ring_shear.TestSieve.test_small_exhaustive_rank) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.792s
+
+OK
+RETURN 0
+=== research/local-20261205-r03 ===
+test_bound_each_field (test_combiner.Tests.test_bound_each_field) ... ok
+test_bound_stable (test_combiner.Tests.test_bound_stable) ... ok
+test_frame_roundtrip (test_combiner.Tests.test_frame_roundtrip) ... ok
+test_frame_trailing (test_combiner.Tests.test_frame_trailing) ... ok
+test_frame_truncated (test_combiner.Tests.test_frame_truncated) ... ok
+test_framing_exhaustive (test_combiner.Tests.test_framing_exhaustive) ... ok
+test_hash_counterexample (test_combiner.Tests.test_hash_counterexample) ... ok
+test_raw_kem (test_combiner.Tests.test_raw_kem) ... ok
+test_raw_signatures (test_combiner.Tests.test_raw_signatures) ... ok
+test_weak_alias (test_combiner.Tests.test_weak_alias) ... ok
+test_weak_malformed (test_combiner.Tests.test_weak_malformed) ... ok
+test_wrong_key_length (test_combiner.Tests.test_wrong_key_length) ... ok
+test_wrong_mode (test_combiner.Tests.test_wrong_mode) ... ok
+test_xor_counterexample_both_orders (test_combiner.Tests.test_xor_counterexample_both_orders) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.003s
+
+OK
+RETURN 0
+=== research/local-20261205-r04 ===
+test_01_certificate (test_quorum.Test.test_01_certificate) ... ok
+test_02_fork_one_restore (test_quorum.Test.test_02_fork_one_restore) ... ok
+test_03_two_restore_breaks (test_quorum.Test.test_03_two_restore_breaks) ... ok
+test_04_weak_2of3 (test_quorum.Test.test_04_weak_2of3) ... ok
+test_05_fresh_stale_cert (test_quorum.Test.test_05_fresh_stale_cert) ... ok
+test_06_challenge_replay (test_quorum.Test.test_06_challenge_replay) ... ok
+test_07_duplicate_identity (test_quorum.Test.test_07_duplicate_identity) ... ok
+test_08_mutated_proposal (test_quorum.Test.test_08_mutated_proposal) ... ok
+test_09_bad_parent (test_quorum.Test.test_09_bad_parent) ... ok
+test_10_replayed_event_new_seq (test_quorum.Test.test_10_replayed_event_new_seq) ... ok
+test_11_concurrent_conflict (test_quorum.Test.test_11_concurrent_conflict) ... ok
+test_12_reopen_lock (test_quorum.Test.test_12_reopen_lock) ... ok
+test_13_fail_closed_partition (test_quorum.Test.test_13_fail_closed_partition) ... ok
+test_14_fresh_one_restore (test_quorum.Test.test_14_fresh_one_restore) ... ok
+test_15_model (test_quorum.Test.test_15_model) ... ok
+test_16_unknown_signer (test_quorum.Test.test_16_unknown_signer) ... ok
+test_17_gap (test_quorum.Test.test_17_gap) ... ok
+test_18_partial_quorum_rollback (test_quorum.Test.test_18_partial_quorum_rollback) ... ok
+test_19_commit_before_sign_failure (test_quorum.Test.test_19_commit_before_sign_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.380s
+
+OK
+RETURN 0
+=== research/local-20261205-r05 ===
+test_clean_both_targets (test_mq_oracle.TestOracle.test_clean_both_targets) ... ok
+test_cost_formula (test_mq_oracle.TestOracle.test_cost_formula) ... ok
+test_empty_quadratic (test_mq_oracle.TestOracle.test_empty_quadratic) ... ok
+test_grover (test_mq_oracle.TestOracle.test_grover) ... ok
+test_inverse (test_mq_oracle.TestOracle.test_inverse) ... ok
+test_mcx (test_mq_oracle.TestOracle.test_mcx) ... ok
+test_planted (test_mq_oracle.TestOracle.test_planted) ... ok
+test_toffoli_decomp (test_mq_oracle.TestOracle.test_toffoli_decomp) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.195s
+
+OK
+RETURN 0

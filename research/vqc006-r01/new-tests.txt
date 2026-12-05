@@ -1,0 +1,21 @@
+test_active_bound (test_research.Tests.test_active_bound) ... ok
+test_balanced_walsh (test_research.Tests.test_balanced_walsh) ... ok
+test_box (test_research.Tests.test_box) ... ok
+test_collisions (test_research.Tests.test_collisions) ... ok
+test_gf (test_research.Tests.test_gf) ... ok
+test_mds_inverse (test_research.Tests.test_mds_inverse) ... ok
+test_mds_minors (test_research.Tests.test_mds_minors) ... ok
+test_pad (test_research.Tests.test_pad) ... ok
+test_permutation (test_research.Tests.test_permutation) ... ok
+test_projection (test_research.Tests.test_projection) ... ok
+test_reference_kem (test_research.Tests.test_reference_kem) ... ok
+test_reference_signatures (test_research.Tests.test_reference_signatures) ... ok
+test_reversible (test_research.Tests.test_reversible) ... ok
+test_sponge_vectors (test_research.Tests.test_sponge_vectors) ... ok
+test_transaction_boundary (test_research.Tests.test_transaction_boundary) ... ok
+test_unbalanced (test_research.Tests.test_unbalanced) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.171s
+
+OK
