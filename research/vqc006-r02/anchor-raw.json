@@ -1,0 +1,28 @@
+[
+  {
+    "case": "local_restore",
+    "second_rejected": true
+  },
+  {
+    "case": "anchor_restore",
+    "second_rejected": true
+  },
+  {
+    "case": "both_restore",
+    "forgery": {
+      "attempts": 19,
+      "different_message": true,
+      "forged": true,
+      "overlap": 4
+    },
+    "same_leaf": true,
+    "valid": true
+  },
+  {
+    "anchor_index": 1,
+    "case": "interrupted",
+    "first_stopped": true,
+    "local_index": 0,
+    "second_rejected": true
+  }
+]

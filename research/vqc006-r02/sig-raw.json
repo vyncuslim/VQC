@@ -1,0 +1,192 @@
+{
+  "algorithms": [
+    "ML-DSA-65",
+    "SLH-DSA-SHA2-128f"
+  ],
+  "rows": [
+    {
+      "case": 0,
+      "envelope_length": 20442,
+      "negative": {
+        "context": true,
+        "domain": true,
+        "epoch": true,
+        "key": true,
+        "length": true,
+        "message": true,
+        "missing_component": true,
+        "overlength_message": true,
+        "reversed_keys": true,
+        "sig1": true,
+        "sig2": true,
+        "trailing": true
+      },
+      "signature_lengths": [
+        3309,
+        17088
+      ],
+      "valid": true
+    },
+    {
+      "case": 1,
+      "envelope_length": 20442,
+      "negative": {
+        "context": true,
+        "domain": true,
+        "epoch": true,
+        "key": true,
+        "length": true,
+        "message": true,
+        "missing_component": true,
+        "overlength_message": true,
+        "reversed_keys": true,
+        "sig1": true,
+        "sig2": true,
+        "trailing": true
+      },
+      "signature_lengths": [
+        3309,
+        17088
+      ],
+      "valid": true
+    },
+    {
+      "case": 2,
+      "envelope_length": 20442,
+      "negative": {
+        "context": true,
+        "domain": true,
+        "epoch": true,
+        "key": true,
+        "length": true,
+        "message": true,
+        "missing_component": true,
+        "overlength_message": true,
+        "reversed_keys": true,
+        "sig1": true,
+        "sig2": true,
+        "trailing": true
+      },
+      "signature_lengths": [
+        3309,
+        17088
+      ],
+      "valid": true
+    },
+    {
+      "case": 3,
+      "envelope_length": 20442,
+      "negative": {
+        "context": true,
+        "domain": true,
+        "epoch": true,
+        "key": true,
+        "length": true,
+        "message": true,
+        "missing_component": true,
+        "overlength_message": true,
+        "reversed_keys": true,
+        "sig1": true,
+        "sig2": true,
+        "trailing": true
+      },
+      "signature_lengths": [
+        3309,
+        17088
+      ],
+      "valid": true
+    },
+    {
+      "case": 4,
+      "envelope_length": 20442,
+      "negative": {
+        "context": true,
+        "domain": true,
+        "epoch": true,
+        "key": true,
+        "length": true,
+        "message": true,
+        "missing_component": true,
+        "overlength_message": true,
+        "reversed_keys": true,
+        "sig1": true,
+        "sig2": true,
+        "trailing": true
+      },
+      "signature_lengths": [
+        3309,
+        17088
+      ],
+      "valid": true
+    },
+    {
+      "case": 5,
+      "envelope_length": 20442,
+      "negative": {
+        "context": true,
+        "domain": true,
+        "epoch": true,
+        "key": true,
+        "length": true,
+        "message": true,
+        "missing_component": true,
+        "overlength_message": true,
+        "reversed_keys": true,
+        "sig1": true,
+        "sig2": true,
+        "trailing": true
+      },
+      "signature_lengths": [
+        3309,
+        17088
+      ],
+      "valid": true
+    },
+    {
+      "case": 6,
+      "envelope_length": 20442,
+      "negative": {
+        "context": true,
+        "domain": true,
+        "epoch": true,
+        "key": true,
+        "length": true,
+        "message": true,
+        "missing_component": true,
+        "overlength_message": true,
+        "reversed_keys": true,
+        "sig1": true,
+        "sig2": true,
+        "trailing": true
+      },
+      "signature_lengths": [
+        3309,
+        17088
+      ],
+      "valid": true
+    },
+    {
+      "case": 7,
+      "envelope_length": 20442,
+      "negative": {
+        "context": true,
+        "domain": true,
+        "epoch": true,
+        "key": true,
+        "length": true,
+        "message": true,
+        "missing_component": true,
+        "overlength_message": true,
+        "reversed_keys": true,
+        "sig1": true,
+        "sig2": true,
+        "trailing": true
+      },
+      "signature_lengths": [
+        3309,
+        17088
+      ],
+      "valid": true
+    }
+  ]
+}

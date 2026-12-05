@@ -1,0 +1,7 @@
+Python 3.13.5
+OS Linux x86_64
+SQLite 3.46.1
+cryptography 46.0.4
+OpenSSL CLI OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)
+cryptography runtime see pip version
+No paid resources or production keys; no external provider invoked.

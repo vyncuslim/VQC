@@ -1,0 +1,184 @@
+{
+  "codewords": 128,
+  "distance": 5,
+  "rows": [
+    {
+      "all_valid_roundtrips": 105,
+      "instance": 0,
+      "invalid_length_one": 151,
+      "max_trials": 105,
+      "min_trials": 1,
+      "public_key": "d90fb9b02c56e4120d92965186f17c",
+      "public_key_recoveries": 105,
+      "rejection_context_check": true,
+      "sum_trials": 5565
+    },
+    {
+      "all_valid_roundtrips": 105,
+      "instance": 1,
+      "invalid_length_one": 151,
+      "max_trials": 105,
+      "min_trials": 1,
+      "public_key": "e1f35c79956aae8f82eba93d6fa2d9",
+      "public_key_recoveries": 105,
+      "rejection_context_check": true,
+      "sum_trials": 5565
+    },
+    {
+      "all_valid_roundtrips": 105,
+      "instance": 2,
+      "invalid_length_one": 151,
+      "max_trials": 105,
+      "min_trials": 1,
+      "public_key": "1441d37d81cdf491191c2ae215373d",
+      "public_key_recoveries": 105,
+      "rejection_context_check": true,
+      "sum_trials": 5565
+    },
+    {
+      "all_valid_roundtrips": 105,
+      "instance": 3,
+      "invalid_length_one": 151,
+      "max_trials": 105,
+      "min_trials": 1,
+      "public_key": "2b995270f64875627d0a4a87edea84",
+      "public_key_recoveries": 105,
+      "rejection_context_check": true,
+      "sum_trials": 5565
+    },
+    {
+      "all_valid_roundtrips": 105,
+      "instance": 4,
+      "invalid_length_one": 151,
+      "max_trials": 105,
+      "min_trials": 1,
+      "public_key": "7b4a2aa42238c1256e053cd9a8a5c2",
+      "public_key_recoveries": 105,
+      "rejection_context_check": true,
+      "sum_trials": 5565
+    },
+    {
+      "all_valid_roundtrips": 105,
+      "instance": 5,
+      "invalid_length_one": 151,
+      "max_trials": 105,
+      "min_trials": 1,
+      "public_key": "494421baafd839b3adc984fcf861ee",
+      "public_key_recoveries": 105,
+      "rejection_context_check": true,
+      "sum_trials": 5565
+    },
+    {
+      "all_valid_roundtrips": 105,
+      "instance": 6,
+      "invalid_length_one": 151,
+      "max_trials": 105,
+      "min_trials": 1,
+      "public_key": "fd23aa1a77e3ad112e47bd76ae5218",
+      "public_key_recoveries": 105,
+      "rejection_context_check": true,
+      "sum_trials": 5565
+    },
+    {
+      "all_valid_roundtrips": 105,
+      "instance": 7,
+      "invalid_length_one": 151,
+      "max_trials": 105,
+      "min_trials": 1,
+      "public_key": "ce918edab0df7d8c68a85eebc95d74",
+      "public_key_recoveries": 105,
+      "rejection_context_check": true,
+      "sum_trials": 5565
+    },
+    {
+      "all_valid_roundtrips": 105,
+      "instance": 8,
+      "invalid_length_one": 151,
+      "max_trials": 105,
+      "min_trials": 1,
+      "public_key": "23ebfe960c6bd74363cac072d4ec70",
+      "public_key_recoveries": 105,
+      "rejection_context_check": true,
+      "sum_trials": 5565
+    },
+    {
+      "all_valid_roundtrips": 105,
+      "instance": 9,
+      "invalid_length_one": 151,
+      "max_trials": 105,
+      "min_trials": 1,
+      "public_key": "d3127ba75987070c188960c9a6a2f4",
+      "public_key_recoveries": 105,
+      "rejection_context_check": true,
+      "sum_trials": 5565
+    },
+    {
+      "all_valid_roundtrips": 105,
+      "instance": 10,
+      "invalid_length_one": 151,
+      "max_trials": 105,
+      "min_trials": 1,
+      "public_key": "7860294b894a7adb3c851e8d20e4f6",
+      "public_key_recoveries": 105,
+      "rejection_context_check": true,
+      "sum_trials": 5565
+    },
+    {
+      "all_valid_roundtrips": 105,
+      "instance": 11,
+      "invalid_length_one": 151,
+      "max_trials": 105,
+      "min_trials": 1,
+      "public_key": "c35ea477591b27a9490284384ca099",
+      "public_key_recoveries": 105,
+      "rejection_context_check": true,
+      "sum_trials": 5565
+    },
+    {
+      "all_valid_roundtrips": 105,
+      "instance": 12,
+      "invalid_length_one": 151,
+      "max_trials": 105,
+      "min_trials": 1,
+      "public_key": "4b4e380bb506bc7ca9c10ca7302096",
+      "public_key_recoveries": 105,
+      "rejection_context_check": true,
+      "sum_trials": 5565
+    },
+    {
+      "all_valid_roundtrips": 105,
+      "instance": 13,
+      "invalid_length_one": 151,
+      "max_trials": 105,
+      "min_trials": 1,
+      "public_key": "2c598f741657657eb91704b008bf79",
+      "public_key_recoveries": 105,
+      "rejection_context_check": true,
+      "sum_trials": 5565
+    },
+    {
+      "all_valid_roundtrips": 105,
+      "instance": 14,
+      "invalid_length_one": 151,
+      "max_trials": 105,
+      "min_trials": 1,
+      "public_key": "182031d9089f5f5a26bc40bbedcf01",
+      "public_key_recoveries": 105,
+      "rejection_context_check": true,
+      "sum_trials": 5565
+    },
+    {
+      "all_valid_roundtrips": 105,
+      "instance": 15,
+      "invalid_length_one": 151,
+      "max_trials": 105,
+      "min_trials": 1,
+      "public_key": "44329ec4100bff8f46ae2f0ae79df0",
+      "public_key_recoveries": 105,
+      "rejection_context_check": true,
+      "sum_trials": 5565
+    }
+  ],
+  "seed": 202612050602,
+  "unique_weight_le_2": 121
+}

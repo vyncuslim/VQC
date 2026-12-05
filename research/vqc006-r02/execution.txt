@@ -1,0 +1,46 @@
+README.md: OK
+all-new-tests.txt: OK
+baseline-a.txt: OK
+baseline-b.txt: OK
+baseline-sha256.txt: OK
+baseline-tree-shas.txt: OK
+environment.txt: OK
+merkle_lamport.py: OK
+new-tests.txt: OK
+raw.json: OK
+reproducibility.txt: OK
+research-errors.txt: OK
+research-repeat-errors.txt: OK
+research.py: OK
+signature-raw.json: OK
+signature-tests.txt: OK
+test_merkle_lamport.py: OK
+test_research.py: OK
+math_boundary: byte-identical outcome JSON
+code_kem: byte-identical outcome JSON
+hash_screen: byte-identical outcome JSON
+signature_reference: byte-identical outcome JSON
+signature_anchor: byte-identical outcome JSON
+quantum_oracle: byte-identical outcome JSON
+test_correctness_and_public_attack (test_r02.CodeTests.test_correctness_and_public_attack) ... ok
+test_distance (test_r02.CodeTests.test_distance) ... ok
+test_rejected_candidate (test_r02.CodeTests.test_rejected_candidate) ... ok
+test_rejection (test_r02.CodeTests.test_rejection) ... ok
+test_inverse_and_vectors (test_r02.HashTests.test_inverse_and_vectors) ... ok
+test_reduced_round_evidence (test_r02.HashTests.test_reduced_round_evidence) ... ok
+test_three_round_integral (test_r02.HashTests.test_three_round_integral) ... ok
+test_two_round_integral (test_r02.HashTests.test_two_round_integral) ... ok
+test_channel (test_r02.MathTests.test_channel) ... ok
+test_dictator (test_r02.MathTests.test_dictator) ... ok
+test_limits (test_r02.MathTests.test_limits) ... ok
+test_parity (test_r02.MathTests.test_parity) ... ok
+test_counts (test_r02.QuantumTests.test_counts) ... ok
+test_oracle (test_r02.QuantumTests.test_oracle) ... ok
+test_anchor (test_r02.SigTests.test_anchor) ... ok
+test_parse (test_r02.SigTests.test_parse) ... ok
+test_real_reference_evidence (test_r02.SigTests.test_real_reference_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.385s
+
+OK

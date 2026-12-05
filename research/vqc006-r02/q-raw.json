@@ -1,0 +1,31 @@
+{
+  "T_per_iteration": 2212,
+  "T_total": 314104,
+  "basis_checks": 65536,
+  "ciphertext": 168,
+  "classical_weight_two_candidates": 105,
+  "diffuser": {
+    "CCX": 25,
+    "H": 32,
+    "X": 30
+  },
+  "grover_iterations": 142,
+  "ideal_success": 0.9999868295189768,
+  "ideal_weight_two_grover_queries": 8,
+  "iteration_gates": {
+    "CCX": 316,
+    "CX": 154,
+    "H": 32,
+    "X": 46
+  },
+  "marked_solutions": 1,
+  "oracle": {
+    "CCX": 291,
+    "CX": 154,
+    "X": 16
+  },
+  "oracle_abstract_depth": 325,
+  "public_key": "c55c590a6e65d31eebb9a44e89f1cc",
+  "qubits": 40,
+  "search_space": 32768
+}
