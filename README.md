@@ -30,3 +30,7 @@ Public specifications, reproducibility, negative results, assumptions and indepe
 See [research notes](research/VQC-003.md). Standards for comparison: [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final), [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final), [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final).
 
 No software license has been selected yet; public visibility does not itself grant a license.
+
+## Latest research checkpoint — VQC-006 R66
+
+[Research update through R66](research/VQC-006-R66.md). Experimental network-ordered signing and revocation using standard ML-DSA-65. Research GO / **PRODUCTION NO-GO**. Original primitive security remains unproven. Earlier tracks and negative findings remain applicable.
