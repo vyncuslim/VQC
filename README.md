@@ -31,6 +31,6 @@ See [research notes](research/VQC-003.md). Standards for comparison: [FIPS 203](
 
 No software license has been selected yet; public visibility does not itself grant a license.
 
-## Latest research checkpoint — VQC-006 R66
+## Latest research checkpoint — VQC-006 R127
 
-[Research update through R66](research/VQC-006-R66.md). Experimental network-ordered signing and revocation using standard ML-DSA-65. Research GO / **PRODUCTION NO-GO**. Original primitive security remains unproven. Earlier tracks and negative findings remain applicable.
+[Research update through R127](research/VQC-Research-Update-2026-12-21.md). Bounded quorum model; safety assertions held under assumptions, but liveness remains unresolved. [Historical R66 update](research/VQC-006-R66.md). Research GO / **PRODUCTION NO-GO**. Original primitive security remains unproven. Earlier tracks and negative findings remain applicable.
